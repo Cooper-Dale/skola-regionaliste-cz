@@ -7,3 +7,7 @@ Nová verze má stejný vzhled jako převody času, nahoře odkaz **← Všechny
 Odkaz zpět vede do nadřazené složky (`../`), tedy z `/delky/` do kořene webu. Pomůcka proto patří do přímé podsložky rozcestníku. Máš-li ji pod jiným názvem, například `/prevody/`, ponech tento název a nahraj oba soubory tam; nevytvářej vedle ní druhou kopii.
 
 Pro pozdější změnu ročníku uprav text `5. třída` v horní části HTML. Bez databáze a externích služeb; ovládání potřebuje zapnutý JavaScript.
+
+## Společný vzhled
+
+Pomůcka načítá `../assets/common.css`. Při prvním nahrání nebo přechodu ze starší verze nahraj také složku **assets/** do kořene webu. Společný vzhled upravuj v tomto CSS; vlastní nákresy a ovládací prvky mají styly v indexu pomůcky. Verze CSS pro mezipaměť se doplňuje automaticky podle času změny souboru.

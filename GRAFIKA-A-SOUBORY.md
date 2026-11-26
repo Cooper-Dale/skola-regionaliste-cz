@@ -1,6 +1,6 @@
 # Grafika a soubory projektu
 
-Projekt [Skolní pomůcky](https://chatgpt.com/g/g-p-6b080927c0288191a774b0978b040258/project) · standard 1 · 26. 11. 2026.
+Projekt [Skolní pomůcky](https://chatgpt.com/g/g-p-6b080927c0288191a774b0978b040258/project) · standard 2 · 26. 11. 2026.
 
 ## Dosavadní zdroje
 
@@ -13,13 +13,13 @@ Projekt [Skolní pomůcky](https://chatgpt.com/g/g-p-6b080927c0288191a774b0978b0
 
 Odkazy vedou na uložené soubory, nikoli na důkaz jejich nahrání do projektu nebo na hosting. Pro samostatnou práci v novém projektu přidej tyto soubory i mezi jeho soubory. Před úpravou vždy otevři aktuální verzi. Skutečný název složky s délkami ověř, pokud jej uživatel mezitím změnil.
 
-Starší čas má návrat na rozcestník a štítek „Matematika · Čas“, zatím bez ročníku. Při příští úpravě času použij standardní ročníkovou hlavičku. Aktuální délky už mají „5. třída · Matematika“.
+Délky i čas mají návrat na rozcestník a štítek „5. třída · Matematika“. Všechny aktuální stránky načítají společný styl `assets/common.css`. Odkazy na starší balíčky výše jsou archivní; aktuální zdrojové soubory jsou v tomto repozitáři.
 
 Vyjmenovaná slova mají předmět Čeština a pořadí 30. Zobrazují vždy jednu řadu B/L/M/P/S/V/Z a umožňují skrýt všechna slova, odkrývat po jednom i přepínat šipkami. Školní výběr je ověřen podle [Internetové jazykové příručky ÚJČ](https://prirucka.ujc.cas.cz/?id=100); řady mohou být v konkrétní učebnici uspořádané jinak.
 
 # Společný vzhled
 
-Verze 1 · 26. 11. 2026. Navazovat na převody délek a času. Přesné společné styly: `assets/base.css`; kostra: `assets/template.php`. CSS vkládat přímo do stránky pro samostatné nahrávání pomůcek.
+Verze 2 · 26. 11. 2026. Navazovat na převody délek a času. Jediný aktuální zdroj společných stylů je **assets/common.css**. Rozcestník i všechny pomůcky jej načítají odkazem; společné CSS nekopíruj do stránek. Vlastní styly rozcestníku a specifické nákresy nebo ovládání pomůcek zůstávají v jejich `<style>`. Výchozí kostra je níže v tomto dokumentu.
 
 | Prvek | Hodnota |
 | --- | --- |
@@ -61,50 +61,25 @@ Používat pole obvykle 22–24 px, viditelné popisky a okamžitou aktualizaci 
 
 Ulož jako UTF-8 `pomucka.json` vedle indexu. `skryt: true` jen schová odkaz. Předměty s vlastním vzhledem: Matematika, Čeština, Angličtina, Přírodověda, Vlastivěda, Informatika, Ostatní.
 
-## Společné CSS
+## Načtení společného CSS
 
-Vlož přímo do `<style>` jednotlivé stránky. Styly pro konkrétní nákres nebo ovládání přidej za tento základ.
+Pomůcka v přímé podsložce načítá společný soubor takto:
 
-```css
-*{box-sizing:border-box}
-:root{--ink:#203b32;--muted:#607164;--green:#214b3c;--paper:#fffefa;--line:#c4cdb9;--gold:#ffcf63}
-body{margin:0;min-height:100vh;color:var(--ink);background:#f7f4e9;background-image:linear-gradient(#41563809 1px,transparent 1px),linear-gradient(90deg,#41563809 1px,transparent 1px);background-size:24px 24px;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{width:min(920px,calc(100% - 36px));margin:26px auto 36px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:34px;font-size:14px}
-.back{color:#41634e;text-underline-offset:4px}
-.tag{font-size:12px;letter-spacing:.04em;padding:4px 11px;background:#e7eddb;border:1px solid #bdc7af;border-radius:30px;white-space:nowrap}
-h1{font:700 clamp(40px,7vw,62px)/1.08 Georgia,serif;letter-spacing:-.045em;margin:0 0 12px}
-.intro{max-width:680px;color:var(--muted);margin:0 0 22px}
-.examples{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:21px}
-.examples>span{font-size:13px;color:var(--muted);margin-right:3px}
-button,input,select{font:inherit;color:inherit}button{cursor:pointer}
-.example{font-size:14px;border:1px solid var(--line);border-radius:30px;background:var(--paper);padding:5px 12px}
-.panel{background:var(--paper);border:1px solid #b8c1ac;border-radius:18px;overflow:hidden;box-shadow:0 6px 0 #213e300c}
-.fields{display:flex;gap:14px;align-items:end;padding:clamp(18px,4vw,29px)}
-label{font-size:15px;font-weight:650;display:block}
-.fields label:first-child{flex:1;min-width:0}
-.fields input,.fields select{width:100%;display:block;font-size:24px;margin-top:6px;padding:10px 12px;border:1px solid #a5afa1;border-radius:9px;background:#fff}
-:focus-visible{outline:3px solid #2c7aac;outline-offset:3px}
-.board{background:var(--green);padding:25px clamp(18px,4vw,29px);color:#fff9e5}
-.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;margin:0 0 9px;color:#bfd4bc}
-.equation{font:700 clamp(29px,6vw,45px)/1.25 Georgia,serif;letter-spacing:-.025em;overflow-wrap:anywhere;margin:0}
-.hint{font-size:15px;color:#f8dda0;margin:11px 0 0;min-height:1.5em}
-.controls,.explanation{padding:22px clamp(18px,4vw,29px) 25px}
-.section-label{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 14px}
-input[type=range]{width:100%;accent-color:#2a654d;cursor:pointer;min-height:32px}
-.error{margin:0;padding:0 25px 22px;font-size:15px;color:#932e24}
-.remember{display:flex;gap:13px;align-items:start;padding:18px 21px;margin:23px 0 0;background:#f5edcc;border:1px solid #dfd19d;border-radius:12px;font-size:15px}
-.remember strong{color:#57451e}.remember p{margin:0}.remember .symbol{font:700 25px Georgia,serif;color:#8a6929}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-[hidden]{display:none!important}
-@media(max-width:500px){.top{margin-bottom:25px;font-size:13px}.tag{font-size:11px;padding:4px 8px}.fields{gap:10px}.remember{padding:16px}}
-@media(max-width:370px){main{width:calc(100% - 24px)}.tag{font-size:10px}.top{gap:7px;font-size:12px}.fields input,.fields select{font-size:20px;padding:9px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+```php
+<link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
 ```
+
+Rozcestník v kořeni používá `assets/common.css` a `__DIR__ . '/assets/common.css'`. PHP připojí čas poslední změny jako verzi, aby prohlížeč po aktualizaci načetl nové CSS. Stránky proto musí obsluhovat PHP server.
+
+Barvy a hlavní rozměry jsou proměnné v `:root` v `assets/common.css`: například `--green`, `--paper`, `--background`, `--content-width`, `--page-gutter`, `--panel-radius`, `--font-body` a `--font-heading`. Změna společného vzhledu patří sem. Rozcestník má vlastní šířku obsahu a rozložení, ostatní prvky sdílí s pomůckami.
+
+Používej společné třídy `.panel`, `.fields`, `.board`, `.equation`, `.hint`, `.controls`, `.error`, `.remember`, `.examples` a `.example`. ID mohou zůstat kvůli ovládání JavaScriptem. Do lokálního `<style>` přidej pouze konkrétní nákresy a prvky dané pomůcky.
+
+Při prvním přechodu nahraj `assets/common.css` i všechny čtyři upravené indexy současně. Při dalších změnách společného stylu stačí nahrát CSS; při přidání pomůcky její složku, pokud už je společné CSS na webu. Automatické nasazení z Gitea zahrne také složku `assets/`.
 
 ## Výchozí kostra stránky
 
-Zástupné tokeny doplní generátor ve skillu. Před předáním je nutné nahradit stav přípravy skutečnou funkční pomůckou.
+Zástupné tokeny nahraď podle zadání. Před předáním je nutné nahradit stav přípravy skutečnou funkční pomůckou.
 
 ```html
 <!doctype html>
@@ -114,9 +89,9 @@ Zástupné tokeny doplní generátor ve skillu. Před předáním je nutné nahr
 <meta name="color-scheme" content="light">
 <meta name="description" content="@@DESCRIPTION@@">
 <title>@@TITLE@@</title>
-<style>
-@@CSS@@
-</style></head>
+<link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
+<!-- Volitelný <style> pouze pro prvky této pomůcky. -->
+</head>
 <body><main>
 <nav class="top" aria-label="Navigace"><a class="back" href="../">← Všechny pomůcky</a><span class="tag">@@GRADE@@. třída · @@SUBJECT@@</span></nav>
 <header><h1>@@TITLE@@</h1><p class="intro">@@DESCRIPTION@@</p></header>

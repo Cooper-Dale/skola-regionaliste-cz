@@ -18,4 +18,8 @@ Adresa po nahrání: **http://skola.regionaliste.cz/vyjmenovana-slova/**.
 
 Pravopis byl ověřen 26. 11. 2026 podle [Internetové jazykové příručky ÚJČ AV ČR – Vyjmenovaná slova](https://prirucka.ujc.cas.cz/?id=100). Nápověda je vlastní stručné vysvětlení.
 
-Nahoře je návrat do kořene a označení **5. třída · Čeština**. Samostatný `index.php` obsahuje HTML/CSS/JavaScript; bez databáze a externích závislostí. Pro zobrazení a přepínání řad je nutný JavaScript.
+Nahoře je návrat do kořene a označení **5. třída · Čeština**. `index.php` obsahuje HTML, JavaScript a specifické styly; společné CSS je v `assets/common.css`; bez databáze a externích závislostí. Pro zobrazení a přepínání řad je nutný JavaScript.
+
+## Společný vzhled
+
+Pomůcka načítá `../assets/common.css`. Při prvním nahrání nebo přechodu ze starší verze nahraj také složku **assets/** do kořene webu. Společný vzhled upravuj v tomto CSS; vlastní nákresy a ovládací prvky mají styly v indexu pomůcky. Verze CSS pro mezipaměť se doplňuje automaticky podle času změny souboru.

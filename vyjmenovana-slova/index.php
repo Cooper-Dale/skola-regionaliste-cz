@@ -5,55 +5,21 @@
 <meta name="color-scheme" content="light">
 <meta name="description" content="Vyber písmeno a zopakuj si jeho řadu. Slova můžeš skrýt a postupně odkrývat.">
 <title>Vyjmenovaná slova</title>
+<link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
 <style>
-*{box-sizing:border-box}
-:root{--ink:#203b32;--muted:#607164;--green:#214b3c;--paper:#fffefa;--line:#c4cdb9;--gold:#ffcf63}
-body{margin:0;min-height:100vh;color:var(--ink);background:#f7f4e9;background-image:linear-gradient(#41563809 1px,transparent 1px),linear-gradient(90deg,#41563809 1px,transparent 1px);background-size:24px 24px;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{width:min(920px,calc(100% - 36px));margin:26px auto 36px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:34px;font-size:14px}
-.back{color:#41634e;text-underline-offset:4px}
-.tag{font-size:12px;letter-spacing:.04em;padding:4px 11px;background:#e7eddb;border:1px solid #bdc7af;border-radius:30px;white-space:nowrap}
-h1{font:700 clamp(40px,7vw,62px)/1.08 Georgia,serif;letter-spacing:-.045em;margin:0 0 12px}
-.intro{max-width:680px;color:var(--muted);margin:0 0 22px}
-.examples{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:21px}
-.examples>span{font-size:13px;color:var(--muted);margin-right:3px}
-button,input,select{font:inherit;color:inherit}button{cursor:pointer}
-.example{font-size:14px;border:1px solid var(--line);border-radius:30px;background:var(--paper);padding:5px 12px}
-.panel{background:var(--paper);border:1px solid #b8c1ac;border-radius:18px;overflow:hidden;box-shadow:0 6px 0 #213e300c}
-.fields{display:flex;gap:14px;align-items:end;padding:clamp(18px,4vw,29px)}
-label{font-size:15px;font-weight:650;display:block}
-.fields label:first-child{flex:1;min-width:0}
-.fields input,.fields select{width:100%;display:block;font-size:24px;margin-top:6px;padding:10px 12px;border:1px solid #a5afa1;border-radius:9px;background:#fff}
-:focus-visible{outline:3px solid #2c7aac;outline-offset:3px}
-.board{background:var(--green);padding:25px clamp(18px,4vw,29px);color:#fff9e5}
-.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;margin:0 0 9px;color:#bfd4bc}
-.equation{font:700 clamp(29px,6vw,45px)/1.25 Georgia,serif;letter-spacing:-.025em;overflow-wrap:anywhere;margin:0}
-.hint{font-size:15px;color:#f8dda0;margin:11px 0 0;min-height:1.5em}
-.controls,.explanation{padding:22px clamp(18px,4vw,29px) 25px}
-.section-label{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700;margin:0 0 14px}
-input[type=range]{width:100%;accent-color:#2a654d;cursor:pointer;min-height:32px}
-.error{margin:0;padding:0 25px 22px;font-size:15px;color:#932e24}
-.remember{display:flex;gap:13px;align-items:start;padding:18px 21px;margin:23px 0 0;background:#f5edcc;border:1px solid #dfd19d;border-radius:12px;font-size:15px}
-.remember strong{color:#57451e}.remember p{margin:0}.remember .symbol{font:700 25px Georgia,serif;color:#8a6929}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-[hidden]{display:none!important}
-@media(max-width:500px){.top{margin-bottom:25px;font-size:13px}.tag{font-size:11px;padding:4px 8px}.fields{gap:10px}.remember{padding:16px}}
-@media(max-width:370px){main{width:calc(100% - 24px)}.tag{font-size:10px}.top{gap:7px;font-size:12px}.fields input,.fields select{font-size:20px;padding:9px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-
 .letters{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:0 0 22px}
-.letter{min-height:54px;border:1px solid #b8c1ac;border-radius:10px;background:var(--paper);font:700 28px Georgia,serif;transition:transform .12s,background .12s}
+.letter{min-height:54px;border:1px solid #b8c1ac;border-radius:10px;background:var(--paper);font:700 28px var(--font-heading);transition:transform .12s,background .12s}
 .letter:hover{background:#eaf0de;transform:translateY(-2px)}
 .letter[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff9e5}
 .board{display:flex;gap:22px;align-items:center}
-.big-letter{font:700 86px/.9 Georgia,serif;color:var(--gold);min-width:66px;text-align:center}
-.board h2{font:700 clamp(25px,4vw,34px)/1.15 Georgia,serif;letter-spacing:-.025em;margin:0}
+.big-letter{font:700 86px/.9 var(--font-heading);color:var(--gold);min-width:66px;text-align:center}
+.board h2{font:700 clamp(25px,4vw,34px)/1.15 var(--font-heading);letter-spacing:-.025em;margin:0}
 .board .hint{font-size:14px;margin:9px 0 0}
 .words{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;list-style:none;padding:25px clamp(18px,4vw,29px);margin:0}
 .word{position:relative;display:flex;align-items:baseline;gap:9px;width:100%;min-height:57px;border:1px solid #c9d2be;border-radius:10px;background:#f6f8ee;padding:9px 14px;text-align:left;transition:background .12s,border-color .12s}
 .word:hover{background:#e9f0dd;border-color:#8da17e}
 .word-number{font-size:11px;color:#7f8d78;min-width:14px;align-self:center}
-.word-text{font:600 clamp(21px,3.3vw,29px)/1.35 Georgia,serif;white-space:nowrap}
+.word-text{font:600 clamp(21px,3.3vw,29px)/1.35 var(--font-heading);white-space:nowrap}
 .word mark{background:#f5e5a6;color:inherit;border-radius:3px;padding:0 1px}
 .word.is-hidden{background:#eef1e6;border-style:dashed}
 .word.is-hidden .word-text{visibility:hidden}
@@ -74,7 +40,6 @@ input[type=range]{width:100%;accent-color:#2a654d;cursor:pointer;min-height:32px
 .more summary{cursor:pointer;color:#41634e;font-weight:600}.more p{margin:10px 0 0}
 .source-note{font-size:12px;color:var(--muted);margin:22px 0 0}.source-note a{color:#41634e;text-underline-offset:3px}
 @media(max-width:500px){.letters{gap:5px}.letter{min-height:47px;font-size:25px}.board{gap:14px}.big-letter{font-size:67px;min-width:48px}.word{padding:8px 10px;gap:7px;min-height:51px}.word-text{font-size:23px}.words{gap:8px}.word.is-hidden::after{left:31px}.paging button{font-size:13px;min-width:0;padding:9px 11px}.position{font-size:12px}}
-
 </style></head>
 <body><main>
 <nav class="top" aria-label="Navigace"><a class="back" href="../">← Všechny pomůcky</a><span class="tag">5. třída · Čeština</span></nav>

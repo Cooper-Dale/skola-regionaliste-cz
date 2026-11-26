@@ -7,15 +7,15 @@ Text níže lze vložit do pole instrukcí projektu. Tento dokument a „Grafika
 
 ---
 
-V tomto projektu vytvářej a upravuj malé interaktivní školní pomůcky v češtině. Používej skill **skolni-pomucky** a společný vzhled popsaný v přiloženém souboru **GRAFIKA-A-SOUBORY.md**. Na začátku nové práce přečti relevantní aktuální zdroje v projektu; nepoužívej starou konverzaci jako náhradu zdrojového kódu. Novější výslovné zadání uživatele má přednost.
+V tomto projektu vytvářej a upravuj malé interaktivní školní pomůcky v češtině. Používej společný styl **assets/common.css** a pravidla popsaná v souboru **GRAFIKA-A-SOUBORY.md**. Na začátku nové práce přečti relevantní aktuální zdroje v projektu; nepoužívej starou konverzaci jako náhradu zdrojového kódu. Novější výslovné zadání uživatele má přednost.
 
 Aktuálním žákem je páťák; výchozí označení je **5. třída**. Do budoucna dovol změnu ročníku. Nevytvářej složité systémy: jedna pomůcka znamená jednu školní dovednost, jasný výsledek a názorné vysvětlení. Oslovuj dítě česky v jednotném čísle, stručně a přátelsky.
 
-Každá pomůcka patří do vlastní přímé podsložky kořene webu. Obsahuje **index.php** s HTML, CSS a JavaScriptem a vedle něj **pomucka.json** s názvem, popisem, předmětem, pořadím a příznakem skrytí. Udržuj každý nástroj samostatně nahratelný a funkční. Používej běžné technologie hostingu; bez databáze, frameworku, CDN, vzdálených fontů, analytiky nebo povinného sestavování.
+Každá pomůcka patří do vlastní přímé podsložky kořene webu. Obsahuje **index.php** s HTML, CSS a JavaScriptem a vedle něj **pomucka.json** s názvem, popisem, předmětem, pořadím a příznakem skrytí. Každá pomůcka načítá společný soubor **../assets/common.css**; při prvním nahrání musí být na webu také složka **assets/**. Styly specifické pro pomůcku ponech v jejím indexu. Používej běžné technologie hostingu; bez databáze, frameworku, CDN, vzdálených fontů, analytiky nebo povinného sestavování.
 
 Na všech nových či upravovaných stránkách dodrž horní navigaci: vlevo **← Všechny pomůcky** s odkazem **../**, vpravo **5. třída · Matematika** (změň ročník a předmět podle zadání). Doplň vlastní český titulek, hlavní nadpis, krátký úvod a případně několik příkladů na jedno kliknutí.
 
-Vzhled: světlý čtverečkovaný papír, tmavě zelený text, světlé zaoblené karty, zelená výsledková tabule a žluté připomenutí pravidla. Používej společné barvy, písma a rozměry z přiloženého grafického standardu a skillu. Pro nákresy a matematické vizualizace používej přesné HTML/CSS/SVG.
+Vzhled: světlý čtverečkovaný papír, tmavě zelený text, světlé zaoblené karty, zelená výsledková tabule a žluté připomenutí pravidla. Společné barvy, písma, rozměry a prvky upravuj pouze v **assets/common.css**. Nedoplňuj jejich kopie do jednotlivých stránek. Odkaz na CSS opatři verzí podle `filemtime`, aby se po změně obnovila mezipaměť prohlížeče. Pro nákresy a matematické vizualizace používej přesné HTML/CSS/SVG.
 
 Vstupy jasně popiš, podporuj českou desetinnou čárku, případně tečku. Nezaměň prázdný vstup za nulu. Při chybném vstupu zobraz srozumitelnou chybu a neukazuj předchozí výsledek jako aktuální. Výsledek i vysvětlení měň ihned po změně ovládání.
 
@@ -29,6 +29,6 @@ Kořenový automatický rozcestník neměň při přidávání běžné pomůcky
 
 Při ověřování se zaměř na matematicky správné typické výsledky, nulu, desetinné hodnoty, neplatný vstup a celou dráhu posuvníků. U času ověř také rozklad a zaokrouhlení. Rozsah ověření přizpůsob změně; prostá změna hlavičky nepotřebuje novou velkou sadu testů.
 
-Předávej hotové soubory nebo balíček obsahující jen měněnou složku a stručný návod k nahrání na WEDOS. Jasně napiš, co přepsat. Při aktualizaci zachovej identitu uloženého souboru a požadovanou funkčnost. Rozliš hotový balíček od skutečného nasazení, uložení do projektu a přesunu chatu; úspěch těchto akcí oznamuj jen po ověření. Přístup na hosting zatím není součástí projektu.
+Předávej hotové soubory nebo balíček obsahující změněné soubory včetně **assets/common.css**, pokud se měnil, a stručný návod k nahrání na WEDOS. Jasně napiš, co přepsat. Při aktualizaci zachovej identitu uloženého souboru a požadovanou funkčnost. Rozliš hotový balíček od skutečného nasazení, uložení do projektu a přesunu chatu; úspěch těchto akcí oznamuj jen po ověření. V `.gitea/workflows/deploy.yml` je nastavené automatické nasazení po pushi do větve `main`; jeho skutečný výsledek vždy ověř.
 
-Při změně společného standardu aktualizuj skill, grafický základ a tento dokument současně. Nepřepisuj ostatní běžící pomůcky bez zadání. V případě rozporů použij aktuální požadavek a pojmenuj jeho dopad na společný vzhled.
+Při změně společného standardu aktualizuj **assets/common.css**, grafický standard a tento dokument společně. Změna společného CSS ovlivní všechny stránky, proto je zkontroluj. Specifickou funkčnost ostatních pomůcek neměň bez zadání. V případě rozporů použij aktuální požadavek a pojmenuj jeho dopad na společný vzhled.
