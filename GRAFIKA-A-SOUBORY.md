@@ -10,6 +10,7 @@ Projekt [Skolní pomůcky](https://chatgpt.com/g/g-p-6b080927c0288191a774b0978b0
 | Aktualizované délky | [prevody-delek.zip](https://chatgpt.com/library?file_id=libfile_8c76fb97b5c08191aa4a89025b5cfdeb&account_id=285bae26-003f-4a9b-8f9a-530b451b8dd3) | zamýšlené `/delky/` |
 | Čas | [prevody-casu.zip](https://chatgpt.com/library?file_id=libfile_eb537889e2c881918d1692159a366fc8&account_id=285bae26-003f-4a9b-8f9a-530b451b8dd3) | zamýšlené `/cas/` |
 | Vyjmenovaná slova | `vyjmenovana-slova.zip` – aktuální soubor vyhledat podle názvu | `/vyjmenovana-slova/` |
+| Anglická výslovnost | aktuální složka `anglictina-vyslovnost/` v repozitáři, včetně `audio/` a `zvuky.json` | `/anglictina-vyslovnost/` |
 
 Odkazy vedou na uložené soubory, nikoli na důkaz jejich nahrání do projektu nebo na hosting. Pro samostatnou práci v novém projektu přidej tyto soubory i mezi jeho soubory. Před úpravou vždy otevři aktuální verzi. Skutečný název složky s délkami ověř, pokud jej uživatel mezitím změnil.
 

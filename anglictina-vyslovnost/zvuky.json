@@ -1,0 +1,383 @@
+[
+  {
+    "id": "ae",
+    "ipa": "æ",
+    "group": "vowels",
+    "name": "Široké e",
+    "parts": [
+      "a c",
+      "a",
+      "t"
+    ],
+    "transcription": "ə ˈkæt",
+    "meaning": "kočka",
+    "tip": "Otevři ústa víc než u českého e. Jazyk nech vpředu a nízko, rty nezaokrouhluj. Zkus zvuk mezi českým e a a.",
+    "contrast": "e",
+    "audio": "audio/ae.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-a_cat.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "o",
+    "ipa": "ɒ",
+    "group": "vowels",
+    "name": "Krátké otevřené o",
+    "parts": [
+      "h",
+      "o",
+      "t"
+    ],
+    "transcription": "hɒt",
+    "meaning": "horký",
+    "tip": "Otevři ústa a lehce zaokrouhli rty. Jazyk je vzadu a nízko. Zvuk je krátký; nejde o dlouhé české ó.",
+    "contrast": "oo",
+    "audio": "audio/o.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-hot.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "i",
+    "ipa": "ɪ",
+    "group": "vowels",
+    "name": "Krátké i",
+    "parts": [
+      "b",
+      "i",
+      "g"
+    ],
+    "transcription": "bɪɡ",
+    "meaning": "velký",
+    "tip": "Rty nech volné. Jazyk je vysoko vpředu, ale níž a uvolněněji než u /iː/. Zvuk je krátký.",
+    "contrast": "ii",
+    "audio": "audio/i.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-big.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "ii",
+    "ipa": "iː",
+    "group": "vowels",
+    "name": "Dlouhé í",
+    "parts": [
+      "gr",
+      "ee",
+      "n"
+    ],
+    "transcription": "ɡriːn",
+    "meaning": "zelený",
+    "tip": "Jazyk dej vysoko dopředu. Rty lehce roztáhni a zvuk podrž. Oproti /ɪ/ se mění délka i poloha jazyka.",
+    "contrast": "i",
+    "audio": "audio/ii.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-green.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "e",
+    "ipa": "e",
+    "group": "vowels",
+    "name": "Krátké e",
+    "parts": [
+      "b",
+      "e",
+      "d"
+    ],
+    "transcription": "bed",
+    "meaning": "postel",
+    "tip": "Začni českým e. Ústa otevři mírně, jazyk nech vpředu a rty volné. Pro /æ/ bys ústa otevřel víc.",
+    "contrast": "ae",
+    "audio": "audio/e.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-bed.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "aa",
+    "ipa": "ɑː",
+    "group": "vowels",
+    "name": "Dlouhé zadní á",
+    "parts": [
+      "a c",
+      "ar",
+      ""
+    ],
+    "transcription": "ə ˈkɑː",
+    "meaning": "auto",
+    "tip": "Otevři ústa a jazyk posuň nízko dozadu. Rty nezaokrouhluj, zvuk podrž. V této britské výslovnosti na konci car nepřidávej r.",
+    "contrast": "uh",
+    "audio": "audio/aa.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-a_car.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "oo",
+    "ipa": "ɔː",
+    "group": "vowels",
+    "name": "Dlouhé otevřené ó",
+    "parts": [
+      "d",
+      "oor",
+      ""
+    ],
+    "transcription": "dɔː",
+    "meaning": "dveře",
+    "tip": "Zaokrouhli rty, jazyk nech vzadu a ústa otevři méně než u /ɒ/. Zvuk podrž. V této britské výslovnosti na konci door není r.",
+    "contrast": "o",
+    "audio": "audio/oo.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-door.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "u",
+    "ipa": "ʊ",
+    "group": "vowels",
+    "name": "Krátké u",
+    "parts": [
+      "b",
+      "oo",
+      "k"
+    ],
+    "transcription": "bʊk",
+    "meaning": "kniha",
+    "tip": "Rty jen lehce zaokrouhli a nech je uvolněné. Jazyk je vysoko, ale ne tak vysoko jako u /uː/. Zvuk je krátký.",
+    "contrast": "uu",
+    "audio": "audio/u.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-book.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "uu",
+    "ipa": "uː",
+    "group": "vowels",
+    "name": "Dlouhé ú",
+    "parts": [
+      "f",
+      "oo",
+      "d"
+    ],
+    "transcription": "fuːd",
+    "meaning": "jídlo",
+    "tip": "Jazyk dej vysoko a rty zaokrouhli. Zvuk podrž. Nejde jen o prodloužené /ʊ/; liší se také poloha jazyka.",
+    "contrast": "u",
+    "audio": "audio/uu.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-food.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "uh",
+    "ipa": "ʌ",
+    "group": "vowels",
+    "name": "Krátké otevřené a",
+    "parts": [
+      "s",
+      "u",
+      "n"
+    ],
+    "transcription": "sʌn",
+    "meaning": "slunce",
+    "tip": "Ústa nech pootevřená, rty uvolněné a nezaokrouhlené. Jazyk je nízko přibližně uprostřed. Vyslov krátce, ne jako české u.",
+    "contrast": "aa",
+    "audio": "audio/uh.ogg",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-sun.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "er",
+    "ipa": "ɜː",
+    "group": "vowels",
+    "name": "Dlouhý středový zvuk",
+    "parts": [
+      "w",
+      "or",
+      "k"
+    ],
+    "transcription": "wɜːk",
+    "meaning": "práce; pracovat",
+    "tip": "Jazyk nech uprostřed úst a rty uvolněné. Zvuk podrž, ale nepřidávej české r. V této britské výslovnosti se r ve work nevyslovuje.",
+    "contrast": "schwa",
+    "audio": "audio/er.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-work.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "schwa",
+    "ipa": "ə",
+    "group": "vowels",
+    "name": "Schwa · slabý neutrální zvuk",
+    "parts": [
+      "sist",
+      "er",
+      ""
+    ],
+    "transcription": "ˈsɪstə",
+    "meaning": "sestra",
+    "tip": "Uvolni rty i jazyk uprostřed úst a vyslov krátký, slabý zvuk. V angličtině bývá v nepřízvučné slabice. Konec sister nevyslovuj jako české er.",
+    "contrast": "er",
+    "audio": "audio/schwa.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-sister.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "th",
+    "ipa": "θ",
+    "group": "consonants",
+    "name": "Neznělé th",
+    "parts": [
+      "",
+      "th",
+      "ank you"
+    ],
+    "transcription": "ˈθæŋk juː",
+    "meaning": "děkuji",
+    "tip": "Špičku jazyka dej lehce mezi zuby a nech kolem ní proudit vzduch. Hlasivky nekmitají. Nezaměň za s, f ani t.",
+    "contrast": "dh",
+    "audio": "audio/th.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-thank_you.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "dh",
+    "ipa": "ð",
+    "group": "consonants",
+    "name": "Znělé th",
+    "parts": [
+      "bro",
+      "th",
+      "er"
+    ],
+    "transcription": "ˈbrʌðə",
+    "meaning": "bratr",
+    "tip": "Špičku jazyka dej lehce mezi zuby jako u /θ/, ale přidej hlas. Když se dotkneš krku, ucítíš chvění. Není to české d ani z.",
+    "contrast": "th",
+    "audio": "audio/dh.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-brother.ogg",
+    "author": "Baryonic Being (Wikimedia Commons)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": "sh",
+    "ipa": "ʃ",
+    "group": "consonants",
+    "name": "Š",
+    "parts": [
+      "fi",
+      "sh",
+      ""
+    ],
+    "transcription": "fɪʃ",
+    "meaning": "ryba",
+    "tip": "Vyslov zvuk podobný českému š. Jazyk přibliž za horní dásně, rty lehce vysuň a nech plynule proudit vzduch.",
+    "contrast": "ch",
+    "audio": "audio/sh.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-fish.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "zh",
+    "ipa": "ʒ",
+    "group": "consonants",
+    "name": "Ž",
+    "parts": [
+      "televi",
+      "s",
+      "ion"
+    ],
+    "transcription": "ˈtelɪvɪʒən",
+    "meaning": "televize",
+    "tip": "Vyslov zvuk podobný českému ž. Stejně jako u /ʃ/ nech proudit vzduch, ale přidej hlas.",
+    "contrast": "j",
+    "audio": "audio/zh.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_sibilant.ogg",
+    "author": "Peter Isotalo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "isolated": true
+  },
+  {
+    "id": "ng",
+    "ipa": "ŋ",
+    "group": "consonants",
+    "name": "Nosové ng",
+    "parts": [
+      "lo",
+      "ng",
+      ""
+    ],
+    "transcription": "lɒŋ",
+    "meaning": "dlouhý",
+    "tip": "Zadní část jazyka opři o měkké patro a nech zvuk proudit nosem. Je to podobný zvuk jako n v českém banka. Ve slově long nepřidávej na konci g.",
+    "contrast": "sh",
+    "audio": "audio/ng.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-long.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "ch",
+    "ipa": "tʃ",
+    "group": "consonants",
+    "name": "Č",
+    "parts": [
+      "",
+      "ch",
+      "icken"
+    ],
+    "transcription": "ˈtʃɪkɪn",
+    "meaning": "kuře",
+    "tip": "Začni krátkým uzávěrem jako u t a hned přejdi do š. Obě části tvoří jeden zvuk, podobný českému č.",
+    "contrast": "sh",
+    "audio": "audio/ch.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-chicken.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "j",
+    "ipa": "dʒ",
+    "group": "consonants",
+    "name": "Dž",
+    "parts": [
+      "oran",
+      "ge",
+      ""
+    ],
+    "transcription": "ˈɒrɪndʒ",
+    "meaning": "pomeranč",
+    "tip": "Vyslov jeden spojený zvuk jako české dž. Začni krátkým uzávěrem a hned přejdi do ž, s hlasem.",
+    "contrast": "zh",
+    "audio": "audio/j.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-orange.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  }
+]
