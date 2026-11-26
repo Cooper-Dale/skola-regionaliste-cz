@@ -20,11 +20,22 @@ jobs:
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
+          set -euo pipefail
+          deploy_dir="$RUNNER_TEMP/skola-web"
+          mkdir -p "$deploy_dir"
+          git archive --format=tar HEAD | tar -x -C "$deploy_dir" \
+            --exclude='.git*' --exclude='*.md' --exclude='*.MD' --exclude='config.local.php'
+          test -f "$deploy_dir/index.php"
+          test ! -e "$deploy_dir/.git"
+          test ! -e "$deploy_dir/.gitea"
+
           if ! command -v lftp >/dev/null 2>&1; then
             apt-get update && apt-get install -y lftp
           fi
           lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "
+          set cmd:fail-exit true;
           set ftp:ssl-force true;
           set ftp:ssl-protect-data true;
-          mirror -R --delete --delete-excluded --verbose --exclude-glob .git* --exclude-glob .gitea* --exclude-glob *.md --exclude-glob *.MD --exclude config.local.php ./ /;
+          lcd \"$deploy_dir\";
+          mirror -R --delete --verbose ./ /;
           quit"
