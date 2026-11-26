@@ -1,0 +1,83 @@
+[
+  {
+    "id": "car",
+    "audio": "audio/car.mp3",
+    "label": "a car",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-a_car.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "door",
+    "audio": "audio/door.ogg",
+    "label": "door",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-door.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "work",
+    "audio": "audio/work.mp3",
+    "label": "work",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-work.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "sister",
+    "audio": "audio/sister.mp3",
+    "label": "sister",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-sister.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "brother",
+    "audio": "audio/brother.mp3",
+    "label": "brother",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-brother.ogg",
+    "author": "Baryonic Being (Wikimedia Commons)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+    "id": "green",
+    "audio": "audio/green.ogg",
+    "label": "green",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-green.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "orange",
+    "audio": "audio/orange.mp3",
+    "label": "orange",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-orange.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  },
+  {
+    "id": "r-sound",
+    "audio": "audio/r-sound.mp3",
+    "label": "Samotné anglické R [ɹ]",
+    "source": "https://commons.wikimedia.org/wiki/File:Alveolar_approximant.ogg",
+    "author": "Erutuon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": "red",
+    "audio": "audio/red.mp3",
+    "label": "red",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-red.ogg",
+    "author": "Association Shtooka, Judith Franck",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en"
+  }
+]

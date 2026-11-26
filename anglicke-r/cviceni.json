@@ -1,0 +1,197 @@
+[
+  {
+    "id": "car",
+    "group": "silent",
+    "parts": [
+      "a ca",
+      "r",
+      ""
+    ],
+    "ipa": "ə ˈkɑː",
+    "spoken": false,
+    "recording": "car",
+    "meaning": "auto",
+    "target": "Jedno R",
+    "tip": "Slovo končí a následuje pauza. V tomto britském modelu koncové R neslyšíš. Samohlásku /ɑː/ podrž."
+  },
+  {
+    "id": "door",
+    "group": "silent",
+    "parts": [
+      "doo",
+      "r",
+      ""
+    ],
+    "ipa": "dɔː",
+    "spoken": false,
+    "recording": "door",
+    "meaning": "dveře",
+    "target": "Jedno R",
+    "tip": "Po R následuje pauza, proto ho vynecháš. Zůstává dlouhý zvuk /ɔː/."
+  },
+  {
+    "id": "work",
+    "group": "silent",
+    "parts": [
+      "wo",
+      "r",
+      "k"
+    ],
+    "ipa": "wɜːk",
+    "spoken": false,
+    "recording": "work",
+    "meaning": "práce; pracovat",
+    "target": "Jedno R",
+    "tip": "Za R následuje souhláskový zvuk /k/. R se neozve, vyslovíš /wɜːk/."
+  },
+  {
+    "id": "sister",
+    "group": "silent",
+    "parts": [
+      "siste",
+      "r",
+      ""
+    ],
+    "ipa": "ˈsɪstə",
+    "spoken": false,
+    "recording": "sister",
+    "meaning": "sestra",
+    "target": "Jedno R",
+    "tip": "Na konci samostatného slova R vynecháš. Konec je slabý zvuk /ə/, ne české er."
+  },
+  {
+    "id": "brother-last",
+    "group": "silent",
+    "parts": [
+      "brothe",
+      "r",
+      ""
+    ],
+    "ipa": "ˈbrʌðə",
+    "spoken": false,
+    "recording": "brother",
+    "meaning": "bratr",
+    "target": "Poslední R",
+    "tip": "Rozhoduješ o posledním R. Před pauzou je němé; první R ve stejném slově se vyslovuje."
+  },
+  {
+    "id": "red",
+    "group": "spoken",
+    "parts": [
+      "",
+      "r",
+      "ed"
+    ],
+    "ipa": "red",
+    "spoken": true,
+    "recording": "red",
+    "meaning": "červený",
+    "target": "Jedno R",
+    "tip": "Za R následuje samohláskový zvuk /e/. R vyslovíš hladce, bez českého drnčení."
+  },
+  {
+    "id": "green",
+    "group": "spoken",
+    "parts": [
+      "g",
+      "r",
+      "een"
+    ],
+    "ipa": "ɡriːn",
+    "spoken": true,
+    "recording": "green",
+    "meaning": "zelený",
+    "target": "Jedno R",
+    "tip": "R stojí před samohláskou /iː/, a proto ho vyslovíš. Nezáleží na tom, že před ním je g."
+  },
+  {
+    "id": "orange",
+    "group": "spoken",
+    "parts": [
+      "o",
+      "r",
+      "ange"
+    ],
+    "ipa": "ˈɒrɪndʒ",
+    "spoken": true,
+    "recording": "orange",
+    "meaning": "pomeranč",
+    "target": "Jedno R",
+    "tip": "R je mezi samohláskovými zvuky a následuje /ɪ/. Proto se ozve i uprostřed slova."
+  },
+  {
+    "id": "brother-first",
+    "group": "spoken",
+    "parts": [
+      "b",
+      "r",
+      "other"
+    ],
+    "ipa": "ˈbrʌðə",
+    "spoken": true,
+    "recording": "brother",
+    "meaning": "bratr",
+    "target": "První R",
+    "tip": "Rozhoduješ o prvním R. Následuje po něm samohláska /ʌ/, takže ho vyslovíš. Poslední R před pauzou zůstává němé."
+  },
+  {
+    "id": "car-park",
+    "group": "linking",
+    "parts": [
+      "ca",
+      "r",
+      " park"
+    ],
+    "ipa": "kɑː pɑːk",
+    "spoken": false,
+    "recording": null,
+    "meaning": "parkoviště",
+    "target": "R ve slově car",
+    "tip": "Za car následuje souhláskový zvuk /p/. Ani při spojení těchto slov se první R neozve."
+  },
+  {
+    "id": "car-engine",
+    "group": "linking",
+    "parts": [
+      "ca",
+      "r",
+      " engine"
+    ],
+    "ipa": "kɑːr endʒɪn",
+    "spoken": true,
+    "recording": null,
+    "meaning": "motor auta",
+    "target": "R ve slově car",
+    "tip": "Spoj slova bez pauzy. Engine začíná samohláskou /e/, a koncové R ve slově car se proto může ozvat jako spojovací R."
+  },
+  {
+    "id": "sister-plays",
+    "group": "linking",
+    "parts": [
+      "siste",
+      "r",
+      " plays"
+    ],
+    "ipa": "sɪstə pleɪz",
+    "spoken": false,
+    "recording": null,
+    "meaning": "sestra si hraje",
+    "target": "R ve slově sister",
+    "tip": "Další slovo začíná souhláskovým zvukem /p/. Koncové R ve slově sister zůstává němé."
+  },
+  {
+    "id": "sister-is",
+    "group": "linking",
+    "parts": [
+      "siste",
+      "r",
+      " is"
+    ],
+    "ipa": "sɪstər ɪz",
+    "spoken": true,
+    "recording": null,
+    "meaning": "sestra je",
+    "target": "R ve slově sister",
+    "tip": "Spoj slova bez pauzy. Is začíná samohláskou /ɪ/, takže se koncové R může vrátit jako spojovací R."
+  }
+]
