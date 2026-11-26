@@ -35,7 +35,7 @@
 .cells.minutes,.cells.seconds{grid-template-columns:repeat(10,minmax(0,1fr))}
 .cell{height:12px;border:1px solid #d3dccb;border-radius:2px;background:linear-gradient(to right,var(--fill) var(--amount,0%),#f0f2e9 var(--amount,0%))}
 .hours{--fill:#8fb476}.minutes{--fill:#8cb2c2}.seconds{--fill:#dab65d}
-footer{font-size:12px;color:var(--muted);margin-top:20px}
+.time-note{font-size:12px;color:var(--muted);margin-top:20px}
 @media(max-width:620px){.groups{grid-template-columns:1fr}.cells{gap:4px}.cell{height:13px}.group{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:start}.group h3{display:block;margin:0;line-height:1.5}.group h3 span{display:block;font-size:11px}.group .cells{margin-top:3px}.fields{gap:10px}.fields select{min-width:100px}.path{gap:3px}.operation{min-width:29px;font-size:11px}.unit{font-size:12px}.unit strong{font-size:20px}}
 @media(max-width:370px){.group{grid-template-columns:105px 1fr}.operation{min-width:24px}}
 </style>
@@ -70,7 +70,8 @@ footer{font-size:12px;color:var(--muted);margin-top:20px}
 </section>
 <aside class="remember"><span class="symbol" aria-hidden="true">!</span><p><strong>Tady se čárka jen tak neposouvá.</strong><br>1 den = 24 hodin. 1 hodina = 60 minut. 1 minuta = 60 sekund.<br>Proto <strong>1,5 h = 1 h 30 min</strong>, protože půl hodiny je 30 minut.</p></aside>
 <noscript><p>Pro převádění času zapni JavaScript.</p></noscript>
-<footer>Převádíme dobu trvání; den tu má vždy 24 hodin. Znak ≈ znamená výsledek zaokrouhlený na nejvýše 6 desetinných míst.</footer>
+<p class="time-note">Převádíme dobu trvání; den tu má vždy 24 hodin. Znak ≈ znamená výsledek zaokrouhlený na nejvýše 6 desetinných míst.</p>
+<?php require __DIR__ . '/../_includes/footer.php'; ?>
 </main>
 <script>
 'use strict';

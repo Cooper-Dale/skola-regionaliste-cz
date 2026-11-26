@@ -39,7 +39,9 @@
 <div class="ticks" id="ticks"></div></div></footer>
 </article>
 <aside class="remember"><span class="symbol" aria-hidden="true">!</span><p><strong>Každý krok znamená desetkrát.</strong><br>Na menší jednotku násobíme 10 a čárku posouváme doprava. Na větší jednotku dělíme 10 a čárku posouváme doleva.<br>Například <strong>1,5 m = 150 cm</strong>: z metrů na centimetry jsou to dva kroky, tedy × 100.</p></aside>
-<noscript>Pro ovládání posuvníku zapni JavaScript.</noscript></main>
+<noscript>Pro ovládání posuvníku zapni JavaScript.</noscript>
+<?php require __DIR__ . '/../_includes/footer.php'; ?>
+</main>
 <script>
 'use strict';
 const units = ['km','hm','dam','m','dm','cm','mm'];

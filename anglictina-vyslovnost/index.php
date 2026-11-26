@@ -109,6 +109,7 @@ mark{background:var(--gold);color:var(--ink);border-radius:3px;padding:0 2px;fon
 <li><a href="<?= h($sound['source']) ?>" target="_blank" rel="noopener noreferrer"><?= h(implode('', $sound['parts'])) ?></a> — <?= h($sound['author']) ?>; <a href="<?= h($sound['licenseUrl']) ?>" target="_blank" rel="noopener noreferrer"><?= h($sound['license']) ?></a>.</li>
 <?php endforeach; ?>
 </ul></details>
+<?php require __DIR__ . '/../_includes/footer.php'; ?>
 </main>
 <script>
 'use strict';

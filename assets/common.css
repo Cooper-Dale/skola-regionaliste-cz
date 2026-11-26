@@ -285,6 +285,42 @@ input[type=range] {
   }
 }
 
+/* Společná patička; obsah je v _includes/footer.php. */
+.site-footer {
+  display:grid;
+  gap:12px;
+  margin-top:44px;
+  padding:23px 0 28px;
+  border-top:1px solid var(--line);
+  font-size:13px;
+  color:var(--muted);
+}
+
+.site-footer-row {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:8px;
+}
+
+.site-footer p {
+  margin:0;
+}
+
+.site-footer-dedication {
+  color:var(--ink);
+  text-align:right;
+}
+
+@media(max-width:500px) {
+  .site-footer {
+    margin-top:32px;
+  }
+  .site-footer-dedication {
+    text-align:left;
+  }
+}
+
 /* Společné ovládání převodníků. */
 .ticks {
   display:flex;

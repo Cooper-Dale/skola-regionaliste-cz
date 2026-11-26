@@ -23,3 +23,5 @@ Nahoře je návrat do kořene a označení **5. třída · Čeština**. `index.p
 ## Společný vzhled
 
 Pomůcka načítá `../assets/common.css`. Při prvním nahrání nebo přechodu ze starší verze nahraj také složku **assets/** do kořene webu. Společný vzhled upravuj v tomto CSS; vlastní nákresy a ovládací prvky mají styly v indexu pomůcky. Verze CSS pro mezipaměť se doplňuje automaticky podle času změny souboru.
+
+Společná patička se načítá z `../_includes/footer.php`. Složka **_includes/** musí být také v kořeni webu. Text věnování měň pouze v tomto společném souboru; vzhled patičky v `assets/common.css`.

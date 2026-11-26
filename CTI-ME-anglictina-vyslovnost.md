@@ -28,3 +28,5 @@ Původní zdroje zvukových souborů, autoři a licence jsou uvedené v `zvuky.j
 Nahraj celou složku **anglictina-vyslovnost/** do kořene webu včetně JSON souborů a složky **audio/**. Na webu musí být také společný soubor **assets/common.css**. Rozcestník se nemění; pomůcku přidá automaticky. Adresa: **/anglictina-vyslovnost/**.
 
 Při automatickém nasazení stačí commit a push do `main`. Nové soubory musejí být součástí commitu, protože nasazování připravuje čistý balíček pomocí `git archive`.
+
+Společná patička se načítá z `../_includes/footer.php`. Složka **_includes/** musí být také v kořeni webu. Text věnování měň pouze v tomto společném souboru; vzhled patičky v `assets/common.css`.

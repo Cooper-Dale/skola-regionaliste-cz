@@ -66,6 +66,7 @@
 <details class="more"><summary>Proč tu není F a proč může být řada v učebnici jiná?</summary><p>Po F nemáme domácí vyjmenovaná slova. Například <strong>fyzika</strong> je přejaté slovo.</p><p>Učebnice se mohou lišit výběrem i pořadím slov. Tady najdeš běžný školní výběr včetně jmen Přibyslav, Litomyšl a Ruzyně. Když se učíš řadu zpaměti do školy, řiď se i svou učebnicí.</p></details>
 <noscript><p>Pro zobrazení řad a přepínání písmen zapni JavaScript.</p></noscript>
 <p class="source-note">Pravopis ověřen podle <a href="https://prirucka.ujc.cas.cz/?id=100" target="_blank" rel="noopener noreferrer">Internetové jazykové příručky ÚJČ AV ČR</a>. Zvýrazněné y/ý patří k vybranému písmenu.</p>
+<?php require __DIR__ . '/../_includes/footer.php'; ?>
 </main>
 <script>
 'use strict';

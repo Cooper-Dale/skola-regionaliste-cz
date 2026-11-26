@@ -144,9 +144,7 @@ h1{font:700 clamp(39px,6.5vw,68px)/1.08 var(--font-heading);letter-spacing:-.045
 .empty{padding:35px;border:1px dashed #aeba9c;border-radius:17px;background:#fffefa99;color:var(--muted)}
 .empty h2{color:var(--ink);font:700 27px var(--font-heading);margin:0 0 10px}
 .empty p{margin:0}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:44px;padding:23px 0 28px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-.foot p{margin:0}
-@media(max-width:500px){main{--page-gutter:15px;width:calc(100% - 2 * var(--page-gutter))}.top{padding:20px 0;margin-bottom:0}.brand{font-size:15px}.grade{font-size:12px;padding:4px 10px}.intro{padding-top:37px}.tools{align-items:stretch}.search{width:100%}.card{min-height:240px;padding:23px}.foot{margin-top:32px}}
+@media(max-width:500px){main{--page-gutter:15px;width:calc(100% - 2 * var(--page-gutter))}.top{padding:20px 0;margin-bottom:0}.brand{font-size:15px}.grade{font-size:12px;padding:4px 10px}.intro{padding-top:37px}.tools{align-items:stretch}.search{width:100%}.card{min-height:240px;padding:23px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
 </style>
 </head>
@@ -189,7 +187,7 @@ h1{font:700 clamp(39px,6.5vw,68px)/1.08 var(--font-heading);letter-spacing:-.045
 <?php else: ?>
 <section class="empty"><h2>První pomůcka už je na cestě.</h2><p>Brzy tu najdeš něco nového k procvičování.</p></section>
 <?php endif; ?>
-<footer class="foot"><p><?= $pocet ?> <?= h($pocetText) ?></p><p>Vlastním tempem. S chutí přijít věcem na kloub.</p></footer>
+<?php $footerSummary = $pocet . ' ' . $pocetText; require __DIR__ . '/_includes/footer.php'; ?>
 </main>
 <script>
 'use strict';

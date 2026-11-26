@@ -1,6 +1,6 @@
 # Grafika a soubory projektu
 
-Projekt [Skolní pomůcky](https://chatgpt.com/g/g-p-6b080927c0288191a774b0978b040258/project) · standard 2 · 26. 11. 2026.
+Projekt [Skolní pomůcky](https://chatgpt.com/g/g-p-6b080927c0288191a774b0978b040258/project) · standard 3 · 26. 11. 2026.
 
 ## Dosavadní zdroje
 
@@ -20,7 +20,7 @@ Vyjmenovaná slova mají předmět Čeština a pořadí 30. Zobrazují vždy jed
 
 # Společný vzhled
 
-Verze 2 · 26. 11. 2026. Navazovat na převody délek a času. Jediný aktuální zdroj společných stylů je **assets/common.css**. Rozcestník i všechny pomůcky jej načítají odkazem; společné CSS nekopíruj do stránek. Vlastní styly rozcestníku a specifické nákresy nebo ovládání pomůcek zůstávají v jejich `<style>`. Výchozí kostra je níže v tomto dokumentu.
+Verze 3 · 26. 11. 2026. Navazovat na převody délek a času. Jediný aktuální zdroj společných stylů je **assets/common.css**. Rozcestník i všechny pomůcky jej načítají odkazem; společné CSS nekopíruj do stránek. Vlastní styly rozcestníku a specifické nákresy nebo ovládání pomůcek zůstávají v jejich `<style>`. Výchozí kostra je níže v tomto dokumentu.
 
 | Prvek | Hodnota |
 | --- | --- |
@@ -78,6 +78,18 @@ Používej společné třídy `.panel`, `.fields`, `.board`, `.equation`, `.hint
 
 Při prvním přechodu nahraj `assets/common.css` i všechny čtyři upravené indexy současně. Při dalších změnách společného stylu stačí nahrát CSS; při přidání pomůcky její složku, pokud už je společné CSS na webu. Automatické nasazení z Gitea zahrne také složku `assets/`.
 
+## Společná patička
+
+Text patičky je pouze v **_includes/footer.php**; vzhled tříd `.site-footer`, `.site-footer-row` a `.site-footer-dedication` je v **assets/common.css**. Všechny stránky sdílí motto „Vlastním tempem. S chutí přijít věcem na kloub.“ a věnování „pro Radku s láskou Cooper 2026“. Rozcestník navíc předává počet pomůcek přes `$footerSummary`; ostatní stránky mají místo něj „Školní pomůcky“.
+
+Patičku načti na konci obsahu, těsně před `</main>`:
+
+```php
+<?php require __DIR__ . '/../_includes/footer.php'; ?>
+```
+
+V kořenovém indexu použij `__DIR__ . '/_includes/footer.php'`. Složku `_includes/` musíš nahrát společně s upravenými stránkami. Automatický rozcestník složky začínající podtržítkem ignoruje a nasazovací balíček ji zahrnuje. Poznámky nebo zdroje ke konkrétní pomůcce patří před společnou patičku.
+
 ## Výchozí kostra stránky
 
 Zástupné tokeny nahraď podle zadání. Před předáním je nutné nahradit stav přípravy skutečnou funkční pomůckou.
@@ -98,5 +110,6 @@ Zástupné tokeny nahraď podle zadání. Před předáním je nutné nahradit s
 <header><h1>@@TITLE@@</h1><p class="intro">@@DESCRIPTION@@</p></header>
 <!-- Nahraď pracovní stav skutečným zadáním, interakcí a vysvětlením. -->
 <section class="panel"><div class="explanation"><h2>Pomůcka se připravuje</h2><p>Brzy si tady vyzkoušíš něco nového.</p></div></section>
+<?php require __DIR__ . '/../_includes/footer.php'; ?>
 </main></body></html>
 ```
