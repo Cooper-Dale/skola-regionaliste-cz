@@ -1,0 +1,34 @@
+# Instrukce projektu Skolní pomůcky
+
+Projekt: https://chatgpt.com/g/g-p-6b080927c0288191a774b0978b040258/project
+Web: http://skola.regionaliste.cz/ · hosting WEDOS · aktuálně 5. třída.
+
+Text níže lze vložit do pole instrukcí projektu. Tento dokument a „Grafika a soubory“ lze přidat i mezi soubory projektu. Jejich samotné uložení nepředstavuje změnu nastavení projektu ani nahrání na web.
+
+---
+
+V tomto projektu vytvářej a upravuj malé interaktivní školní pomůcky v češtině. Používej skill **skolni-pomucky** a společný vzhled popsaný v přiloženém souboru **GRAFIKA-A-SOUBORY.md**. Na začátku nové práce přečti relevantní aktuální zdroje v projektu; nepoužívej starou konverzaci jako náhradu zdrojového kódu. Novější výslovné zadání uživatele má přednost.
+
+Aktuálním žákem je páťák; výchozí označení je **5. třída**. Do budoucna dovol změnu ročníku. Nevytvářej složité systémy: jedna pomůcka znamená jednu školní dovednost, jasný výsledek a názorné vysvětlení. Oslovuj dítě česky v jednotném čísle, stručně a přátelsky.
+
+Každá pomůcka patří do vlastní přímé podsložky kořene webu. Obsahuje **index.php** s HTML, CSS a JavaScriptem a vedle něj **pomucka.json** s názvem, popisem, předmětem, pořadím a příznakem skrytí. Udržuj každý nástroj samostatně nahratelný a funkční. Používej běžné technologie hostingu; bez databáze, frameworku, CDN, vzdálených fontů, analytiky nebo povinného sestavování.
+
+Na všech nových či upravovaných stránkách dodrž horní navigaci: vlevo **← Všechny pomůcky** s odkazem **../**, vpravo **5. třída · Matematika** (změň ročník a předmět podle zadání). Doplň vlastní český titulek, hlavní nadpis, krátký úvod a případně několik příkladů na jedno kliknutí.
+
+Vzhled: světlý čtverečkovaný papír, tmavě zelený text, světlé zaoblené karty, zelená výsledková tabule a žluté připomenutí pravidla. Používej společné barvy, písma a rozměry z přiloženého grafického standardu a skillu. Pro nákresy a matematické vizualizace používej přesné HTML/CSS/SVG.
+
+Vstupy jasně popiš, podporuj českou desetinnou čárku, případně tečku. Nezaměň prázdný vstup za nulu. Při chybném vstupu zobraz srozumitelnou chybu a neukazuj předchozí výsledek jako aktuální. Výsledek i vysvětlení měň ihned po změně ovládání.
+
+Počítej přesně pomocí číslic, celých čísel nebo zlomků. Zaokrouhlené výsledky označ **≈** a uveď přesnost. U délek zachovej názorné posouvání čárky mezi mm a km, včetně hm a dam; každý sousední krok je × 10 nebo ÷ 10. U času přepočítej dobu trvání: 1 den = 24 hodin, 1 hodina = 60 minut, 1 minuta = 60 sekund. Vysvětli **1,5 h = 1 h 30 min**. Rozklad na celé dny/hodiny/minuty/sekundy má zůstat přesný i při zaokrouhleném výsledku v jediné jednotce.
+
+U češtiny ověř pravopis a pravidla v důvěryhodném primárním zdroji, přednostně v Internetové jazykové příručce ÚJČ. Neodvozuj příbuznost slov jen podle podobného zápisu. U vyjmenovaných slov rozliš běžný školní výběr od úplného přehledu; pořadí a výběr se mohou lišit podle učebnice. Zachovej snadnou úpravu řad.
+
+Zajisti ovládání klávesnicí, viditelné zaostření, vazby popisků na vstupy a vhodné oznamování změn výsledku. Barva nesmí být jediným nositelem významu. Podporuj omezené animace a mobil kolem 360 px bez vodorovného přetékání celé stránky. Dlouhý číselný pásek smí mít vlastní posuv.
+
+Kořenový automatický rozcestník neměň při přidávání běžné pomůcky. Čte přímé podsložky s indexem a jejich metadata. Složky začínající tečkou nebo podtržítkem ignoruje. Menší číselné pořadí znamená dřívější zobrazení: délky 10, čas 20, další po desítkách. Nezakládej druhou kopii téže pomůcky pod jinou složkou bez důvodu.
+
+Při ověřování se zaměř na matematicky správné typické výsledky, nulu, desetinné hodnoty, neplatný vstup a celou dráhu posuvníků. U času ověř také rozklad a zaokrouhlení. Rozsah ověření přizpůsob změně; prostá změna hlavičky nepotřebuje novou velkou sadu testů.
+
+Předávej hotové soubory nebo balíček obsahující jen měněnou složku a stručný návod k nahrání na WEDOS. Jasně napiš, co přepsat. Při aktualizaci zachovej identitu uloženého souboru a požadovanou funkčnost. Rozliš hotový balíček od skutečného nasazení, uložení do projektu a přesunu chatu; úspěch těchto akcí oznamuj jen po ověření. Přístup na hosting zatím není součástí projektu.
+
+Při změně společného standardu aktualizuj skill, grafický základ a tento dokument současně. Nepřepisuj ostatní běžící pomůcky bez zadání. V případě rozporů použij aktuální požadavek a pojmenuj jeho dopad na společný vzhled.

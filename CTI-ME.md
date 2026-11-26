@@ -1,0 +1,46 @@
+# Rozcestník školních pomůcek
+
+## Nahrání na WEDOS
+
+1. Nahraj `index.php` z tohoto balíčku do kořene webu **skola.regionaliste.cz** (podle současné odpovědi serveru jde o `/subdom/skola/`). Pokud tam máš starý index, nejdřív si ho zazálohuj. Nenechávej vedle něj jiný výchozí `index.html`, který by server mohl načíst přednostně.
+2. Každou pomůcku dej do vlastní podsložky, například `delky/index.php`. Pokud máš převody délek nyní v kořeni, přesuň jejich soubor nejdřív do složky `delky` a teprve potom nahraj nový kořenový index.
+3. Otevři web. Rozcestník při každém načtení najde přímé podsložky s `index.php`, `index.html` nebo `index.htm`. Název získá z `<title>` stránky; pokud titulek nenajde nebo obsahuje dynamické PHP, použije název složky.
+
+Příklad umístění:
+
+| Soubor na webu | Účel |
+| --- | --- |
+| `/index.php` | Tento rozcestník |
+| `/delky/index.php` | Dříve vytvořené převody délek |
+| `/zlomky/index.html` | Budoucí pomůcka pro zlomky |
+| `/zlomky/pomucka.json` | Volitelné pojmenování, popis a předmět |
+
+**Přidání další pomůcky = nahrání další složky.** Menu se upravovat nemusí. Není potřeba databáze, Composer ani připojení k externím službám. Karty fungují i bez JavaScriptu; JavaScript přidává hledání a filtrování předmětů. Hledání funguje také bez diakritiky.
+
+## Volitelné podrobnosti pomůcky
+
+Do složky konkrétní pomůcky přidej soubor `pomucka.json` v UTF-8:
+
+```json
+{
+  "nazev": "Převody délek",
+  "popis": "Posouvej desetinnou čárku a převáděj od milimetrů po kilometry.",
+  "predmet": "Matematika",
+  "poradi": 10,
+  "skryt": false
+}
+```
+
+Všechny položky jsou volitelné. `nazev` má přednost před titulkem stránky. Menší `poradi` znamená dřívější zobrazení (výchozí je 100). Při stejném pořadí rozhoduje název; řazení je přirozené a nerozlišuje velikost písmen, není však podle české abecedy. `skryt: true` pomůcku odstraní z nabídky, její přímý odkaz dál funguje. Chybný JSON se ignoruje a použijí se výchozí údaje.
+
+Předměty s vlastní barvou a symbolem: **Matematika, Čeština, Angličtina, Přírodověda, Vlastivěda, Informatika, Ostatní**. Můžeš napsat i jiný předmět, získá obecný symbol. Bez metadat patří pomůcka do Ostatních; rozpoznané převody jednotek se automaticky zařadí do Matematiky.
+
+Složky začínající tečkou nebo podtržítkem a symbolické odkazy se nezobrazují. Pro dočasné vyřazení rozpracované pomůcky tedy stačí například `_rozpracovano/`. Skenuje se jen jedna úroveň; samostatné PHP/HTML soubory přímo v kořeni ani hlubší podsložky se do nabídky nepřidávají. Kořen vyhraď školním pomůckám; ostatní podsložky s indexem se také zařadí automaticky.
+
+## Za rok
+
+Na začátku `index.php` změň `$rocnik = 5;` na `$rocnik = 6;`. Ročník je pouze popisek stránky, ne filtr pomůcek. Nadpis lze změnit proměnnou `$nadpis`.
+
+## Provoz
+
+Určeno pro PHP 7.4 a novější (včetně PHP 8.x). Pomůcky se pouze čtou jako text, jejich PHP se při sestavování nabídky nespouští. Rozcestník neobsahuje přihlašování ani nahrávání souborů; pomůcky přidáváš jako dosud přes správu hostingu nebo FTP.
