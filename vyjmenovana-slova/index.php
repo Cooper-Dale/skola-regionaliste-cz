@@ -72,12 +72,12 @@
 (() => {
     // Školní výběr. Řady lze přizpůsobit konkrétní učebnici přímo zde.
     const rows = [
-        {letter: 'B', words: ['být', 'bydlit', 'obyvatel', 'byt', 'příbytek', 'nábytek', 'dobytek', 'obyčej', 'bystrý', 'bylina', 'kobyla', 'býk', 'babyka', 'Přibyslav']},
-        {letter: 'L', words: ['slyšet', 'mlýn', 'blýskat se', 'polykat', 'vzlykat', 'plynout', 'plýtvat', 'lysý', 'lýtko', 'lýko', 'lyže', 'pelyněk', 'plyš']},
+        {letter: 'B', words: ['být', 'bydlit', 'obyvatel', 'byt', 'příbytek', 'nábytek', 'dobytek', 'zbytek', 'obyčej', 'bystrý', 'bylina', 'kobyla', 'býk', 'babyka', 'Přibyslav']},
+        {letter: 'L', words: ['slyšet', 'mlýn', 'blýskat se', 'polykat', 'plynout', 'plýtvat', 'vzlykat', 'lysý', 'lýtko', 'lýko', 'lyže', 'pelyněk', 'plyš']},
         {letter: 'M', words: ['my', 'mýt', 'myslit (myslet)', 'mýlit se', 'hmyz', 'myš', 'hlemýžď', 'mýtit', 'zamykat', 'smýkat', 'dmýchat', 'chmýří', 'nachomýtnout se', 'mýto', 'mys', 'Litomyšl']},
-        {letter: 'P', words: ['pýcha', 'pytel', 'pysk', 'netopýr', 'slepýš', 'pyl', 'kopyto', 'klopýtat', 'třpytit se', 'zpytovat', 'pykat', 'pýr', 'pýří', 'pýřit se']},
+        {letter: 'P', words: ['pýcha', 'pytel', 'pysk', 'netopýr', 'slepýš', 'pyl', 'kopyto', 'klopýtat', 'třpytit se', 'zpytovat', 'pykat', 'pýr', 'pýří', 'pýřit se', 'čepýřit se']},
         {letter: 'S', words: ['syn', 'sytý', 'sýr', 'syrový', 'sychravý', 'usychat', 'sýkora', 'sýček', 'sysel', 'syčet', 'sypat']},
-        {letter: 'V', words: ['vy', 'vykat', 'vysoký', 'výt', 'výskat', 'zvykat', 'žvýkat', 'vydra', 'výr', 'vyžle', 'povyk', 'výheň']},
+        {letter: 'V', words: ['vy', 'vykat', 'vysoký', 'výt', 'výskat', 'zvykat', 'žvýkat', 'vydra', 'výr', 'vyžle', 'povyk', 'výheň', 'slova s předponou vy-, vý-']},
         {letter: 'Z', words: ['brzy', 'jazyk', 'nazývat (se)', 'Ruzyně']}
     ];
     const byId = id => document.getElementById(id);
