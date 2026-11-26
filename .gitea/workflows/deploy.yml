@@ -26,5 +26,5 @@ jobs:
           lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "
           set ftp:ssl-force true;
           set ftp:ssl-protect-data true;
-          mirror -R --verbose --exclude-glob .git* --exclude-glob .gitea* --exclude-glob *.md --exclude-glob *.MD --exclude config.local.php ./ /;
+          mirror -R --delete --delete-excluded --verbose --exclude-glob .git* --exclude-glob .gitea* --exclude-glob *.md --exclude-glob *.MD --exclude config.local.php ./ /;
           quit"
