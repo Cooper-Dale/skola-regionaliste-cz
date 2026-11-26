@@ -32,10 +32,10 @@ jobs:
           if ! command -v lftp >/dev/null 2>&1; then
             apt-get update && apt-get install -y lftp
           fi
+          cd "$deploy_dir"
           lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "
           set cmd:fail-exit true;
           set ftp:ssl-force true;
           set ftp:ssl-protect-data true;
-          lcd \"$deploy_dir\";
           mirror -R --delete --verbose ./ /;
           quit"
