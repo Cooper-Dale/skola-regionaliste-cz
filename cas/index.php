@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="description" content="Převody času pro školáky: dny, hodiny, minuty a sekundy s názorným rozkladem a postupem výpočtu.">
 <title>Převody času</title>
+<?php require __DIR__ . '/../_includes/favicon.php'; ?>
 <link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
 <style>
 .fields select{min-width:130px}

@@ -6,6 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="description" content="Převody délek pro 5. třídu. Posouvej desetinnou čárku a převáděj od milimetrů po kilometry.">
 <title>Převody délek</title>
+<?php require __DIR__ . '/../_includes/favicon.php'; ?>
 <link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
 <style>
 .scroll{overflow-x:auto;margin:16px 0}

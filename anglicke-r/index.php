@@ -11,6 +11,7 @@ function h(string $value): string { return htmlspecialchars($value, ENT_QUOTES |
 <meta name="color-scheme" content="light">
 <meta name="description" content="Samostatné cvičení na anglické R: kdy ho v běžné britské výslovnosti vyslovit, kdy vynechat a jak ho říct bez českého drnčení.">
 <title>Anglické R: vyslovit, nebo vynechat?</title>
+<?php require __DIR__ . '/../_includes/favicon.php'; ?>
 <link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
 <style>
 .toolbar,.modes,.audio-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:9px}

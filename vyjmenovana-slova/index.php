@@ -5,6 +5,7 @@
 <meta name="color-scheme" content="light">
 <meta name="description" content="Vyber písmeno a zopakuj si jeho řadu. Slova můžeš skrýt a postupně odkrývat.">
 <title>Vyjmenovaná slova</title>
+<?php require __DIR__ . '/../_includes/favicon.php'; ?>
 <link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
 <style>
 .letters{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:0 0 22px}

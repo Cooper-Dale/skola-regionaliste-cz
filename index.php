@@ -114,6 +114,7 @@ $pocetText = $pocet === 1 ? 'pomůcka k objevování' : ($pocet >= 2 && $pocet <
 <meta name="color-scheme" content="light">
 <meta name="description" content="Jednoduché školní pomůcky. Zkoušej, objevuj a procvičuj vlastním tempem.">
 <title>Školní pomůcky · <?= h((string) $rocnik) ?>. třída</title>
+<?php require __DIR__ . '/_includes/favicon.php'; ?>
 <link rel="stylesheet" href="assets/common.css?v=<?= filemtime(__DIR__ . '/assets/common.css') ?>">
 <style>
 main{--content-width:1060px;--page-gutter:20px;margin:auto}

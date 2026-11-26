@@ -11,6 +11,7 @@ function h(string $value): string { return htmlspecialchars($value, ENT_QUOTES |
 <meta name="color-scheme" content="light">
 <meta name="description" content="Anglické fonetické znaky pro školáky. Britské nahrávky, návod k výslovnosti a krátké procvičování samohlásek i dalších zvuků.">
 <title>Anglická výslovnost</title>
+<?php require __DIR__ . '/../_includes/favicon.php'; ?>
 <link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
 <style>
 .toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:20px}

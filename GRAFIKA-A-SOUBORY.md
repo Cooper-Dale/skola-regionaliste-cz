@@ -91,6 +91,12 @@ Patičku načti na konci obsahu, těsně před `</main>`:
 
 V kořenovém indexu použij `__DIR__ . '/_includes/footer.php'`. Složku `_includes/` musíš nahrát společně s upravenými stránkami. Automatický rozcestník složky začínající podtržítkem ignoruje a nasazovací balíček ji zahrnuje. Poznámky nebo zdroje ke konkrétní pomůcce patří před společnou patičku.
 
+## Favicon
+
+Společná ikona je světlé stylizované š na zeleném zaobleném čtverci. Zdroj je **favicon.svg** v kořeni webu. **favicon.ico** je odvozená verze pro starší prohlížeče (16, 32, 48 a 64 px); při změně SVG obnov také ICO. Obě varianty načítá společný soubor **_includes/favicon.php**, včetně verze podle času změny.
+
+Do `<head>` nové pomůcky přidej `<?php require __DIR__ . '/../_includes/favicon.php'; ?>`. V kořenovém indexu použij `__DIR__ . '/_includes/favicon.php'`. Všechny stránky tak sdílí jednu ikonu i definici jejích odkazů.
+
 ## Výchozí kostra stránky
 
 Zástupné tokeny nahraď podle zadání. Před předáním je nutné nahradit stav přípravy skutečnou funkční pomůckou.
@@ -103,6 +109,7 @@ Zástupné tokeny nahraď podle zadání. Před předáním je nutné nahradit s
 <meta name="color-scheme" content="light">
 <meta name="description" content="@@DESCRIPTION@@">
 <title>@@TITLE@@</title>
+<?php require __DIR__ . '/../_includes/favicon.php'; ?>
 <link rel="stylesheet" href="../assets/common.css?v=<?= filemtime(__DIR__ . '/../assets/common.css') ?>">
 <!-- Volitelný <style> pouze pro prvky této pomůcky. -->
 </head>
