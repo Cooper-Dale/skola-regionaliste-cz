@@ -3,7 +3,7 @@
 ## Nahrání na WEDOS
 
 1. Nahraj složku `assets/` se společným souborem `common.css`. Při přechodu na centrální styl nahraj také aktualizované indexy všech tří pomůcek.
-2. Nahraj `index.php` z tohoto balíčku do kořene webu **skola.regionaliste.cz** (podle současné odpovědi serveru jde o `/subdom/skola/`). Pokud tam máš starý index, nejdřív si ho zazálohuj. Nenechávej vedle něj jiný výchozí `index.html`, který by server mohl načíst přednostně.
+2. Nahraj `index.php` z tohoto balíčku přímo do kořene FTP účtu (`/`), který odpovídá kořeni webu **skola.regionaliste.cz**. Nevkládej jej do další složky `www/`. Pokud tam máš starý index, nejdřív si ho zazálohuj. Nenechávej vedle něj jiný výchozí `index.html`, který by server mohl načíst přednostně.
 3. Každou pomůcku dej do vlastní podsložky, například `delky/index.php`. Pokud máš převody délek nyní v kořeni, přesuň jejich soubor nejdřív do složky `delky` a teprve potom nahraj nový kořenový index.
 4. Otevři web. Rozcestník při každém načtení najde přímé podsložky s `index.php`, `index.html` nebo `index.htm`. Název získá z `<title>` stránky; pokud titulek nenajde nebo obsahuje dynamické PHP, použije název složky.
 
@@ -47,4 +47,4 @@ Na začátku `index.php` změň `$rocnik = 5;` na `$rocnik = 6;`. Ročník je po
 
 Určeno pro PHP 7.4 a novější (včetně PHP 8.x). Pomůcky se pouze čtou jako text, jejich PHP se při sestavování nabídky nespouští. Rozcestník neobsahuje přihlašování ani nahrávání souborů; pomůcky přidáváš jako dosud přes správu hostingu nebo FTP.
 
-V `.gitea/workflows/deploy.yml` je nastavené automatické nasazení na WEDOS po pushi do větve `main`, včetně složky `assets/`. Lokální úprava sama nasazení nespouští.
+V `.gitea/workflows/deploy.yml` je nastavené automatické nasazení na WEDOS po pushi do větve `main`, přímo do kořene FTP účtu (`/`), včetně složky `assets/`. Nasazení přidává a aktualizuje soubory, ale nemaže soubory, které jsou pouze na serveru. Lokální úprava sama nasazení nespouští.
