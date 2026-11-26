@@ -20,6 +20,9 @@ jobs:
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
+          if ! command -v lftp >/dev/null 2>&1; then
+            apt-get update && apt-get install -y lftp
+          fi
           lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" -e "
           set ftp:ssl-force true;
           set ftp:ssl-protect-data true;
