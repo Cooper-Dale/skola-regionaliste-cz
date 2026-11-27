@@ -153,7 +153,8 @@ config.items.forEach((item,index) => {
   const group = svg('g', {class:'map-feature', 'data-id':item.id, 'data-kind':item.kind, role:'button', tabindex:'0'});
   if (item.path) {
     group.append(svg('path', {d:item.path, class:'feature-shape', 'clip-path':'url(#country-clip)'}));
-    group.append(svg('path', {d:item.path, class:'feature-hit', 'clip-path':'url(#country-clip)', 'aria-hidden':'true'}));
+    // Adjacent regions already have clickable interiors; a wide hit stroke would cover their neighbours.
+    if (item.kind !== 'region') group.append(svg('path', {d:item.path, class:'feature-hit', 'clip-path':'url(#country-clip)', 'aria-hidden':'true'}));
   }
   const [x,y] = item.anchor;
   if (item.kind === 'city') {

@@ -1,6 +1,6 @@
 # Slepé mapy Česka pro 5. třídu
 
-Čtyři samostatné pomůcky se v automatickém rozcestníku objeví v předmětu Vlastivěda:
+Pět samostatných pomůcek se v automatickém rozcestníku objeví v předmětu Vlastivěda:
 
 | Složka | Obsah | Pořadí |
 | --- | --- | --- |
@@ -8,6 +8,7 @@
 | `mapa-reky/` | Labe, Vltava, Ohře, Berounka, Sázava, Otava, Lužnice, Morava, Dyje, Odra | 90 |
 | `mapa-narodni-parky/` | Krkonošský NP, NP Šumava, NP Podyjí, NP České Švýcarsko | 100 |
 | `mapa-pohori/` | Šumava, Český les, Krušné hory, Jizerské hory, Krkonoše, Orlické hory, Králický Sněžník, Hrubý Jeseník, Moravskoslezské Beskydy, Bílé Karpaty | 110 |
+| `mapa-kraje/` | Všech 14 krajů, včetně samostatné Prahy; sídla, rozloha, vodstvo a dominanty | 120 |
 
 ## Učení a procvičování
 
@@ -32,6 +33,14 @@ Pohoří uvádějí nejvyšší vrchol na českém území a nadmořskou výšku
 
 Mapa má přiblížení, vlastní posuv a obnovení celého pohledu. Objekty fungují i klávesami Tab, Enter a mezerník; pod mapou jsou alternativní velká tlačítka. Ve zkoušení názvy nejsou v přístupných názvech značek před odpovědí. Výsledek a nápověda se oznamují i čtečce obrazovky.
 
+## Kraje ČR
+
+Nová pomůcka `mapa-kraje/` používá stejné režimy Učím se / Najdi na mapě / Poznej název, nápovědu a cílené opakování. Obsahuje všech 14 krajů s aktuálními názvy a kódy NUTS 3. Doplňující údaje se zobrazují při učení a až po odpovědi: sídlo, rozloha, státní hranice, vybrané vodstvo, dominanty a pomůcka k zapamatování. Rozlohy jsou z ČSÚ k 31. 12. 2025, zaokrouhlené na celé km² a označené ≈. Každý kraj má primární zdroj a odkaz na českou Wikipedii. Počet obyvatel se neuvádí, aby se učivo neopíralo o rychle stárnoucí statistiku.
+
+Praha je samostatný kraj. U Středočeského kraje je výslovně uvedeno, že jeho úřad sídlí v Praze mimo vlastní území kraje. Mapa zachovává pražský otvor ve Středočeském kraji. Geometrie krajů © ČÚZK, získané ze služby AOPK ČR `Aplikace/SpravCleneni/MapServer/0`, CC BY 4.0; podrobnosti v `THIRD_PARTY_NOTICES.md`. Veškeré geometrie jsou místní a nepotřebují za běhu mapovou službu.
+
+Kraje mají vlastní typ `region` s vyplněnou plochou a viditelnými hranicemi. U sousedících krajů se nepřidává široký neviditelný tah určený pro malé objekty a řeky; překrýval by hranice a chybně zachytával kliknutí do sousedního kraje. Přesná plocha, číslo a tlačítko pod mapou zůstávají klikatelné. Oba vzhledy Papír i Kostičky fungují společně s ostatními pomůckami.
+
 ## Soubory a změny učiva
 
 Každá složka obsahuje `index.php`, `pomucka.json` a `mapa.json`. Jména, fakta, nápovědy a SVG geometrie jsou v `mapa.json`. Pole `anchor` určuje polohu značky, volitelné `labelAnchor` polohu názvu s odkazovou čarou. Řeky jsou skutečné linie, parky a pohoří plochy; nejde o odhadnuté ovály.
@@ -54,6 +63,8 @@ Souřadnice se zobrazují ve společném jednoduchém válcovém zobrazení s p�
 ## Ověření
 
 `node tests/slepe-mapy.cjs` kontroluje všechna data, unikátnost otázek a nabídek, oba směry zkoušení, chyby, nápovědu, „Nevím“, ochranu proti dvojímu započtení, konec kola a cílené opakování. V prohlížeči byl ověřen celý průchod čtyřotázkovým kolem včetně skóre 1/4 a následného opakování tří míst, výběr značky klávesnicí, učení, odkrývání názvů, skrytí názvů před odpovědí, vazba promíchaných čísel na tlačítka, přiblížení a všechny čtyři stránky při 360 px bez přetékání celé stránky. Místní náhled dosazuje data do stejné HTML šablony, protože zde není PHP; skutečný běh PHP se ověřuje po nasazení.
+
+Při přidání krajů bylo v prohlížeči ověřeno všech 14 značek a všech 14 sad doplňujících údajů, celé kolo Poznej název s výsledkem 14/14, režim Najdi na mapě s nápovědou a odhalením, skrytí údajů před odpovědí, výběr Prahy klávesnicí a oba vzhledy při 360 px bez vodorovného přetékání stránky.
 
 ## Nasazení
 

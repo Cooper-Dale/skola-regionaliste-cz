@@ -37,6 +37,8 @@ $mapTitle = htmlspecialchars($map['title'], ENT_QUOTES, 'UTF-8');
 .map-feature[data-kind=river] .feature-shape{fill:none;stroke:#448ca4;stroke-width:3.5}
 .map-feature[data-kind=mountain] .feature-shape{fill:#d9dfc2;stroke:#7c8b60;stroke-width:1.5}
 .map-feature[data-kind=park] .feature-shape{fill:#aacda0;stroke:#487c49;stroke-width:2}
+.map-feature[data-kind=region] .feature-shape{fill:#e2e9d7;fill-rule:evenodd;stroke:#71816b;stroke-width:1.8}
+.map-feature.is-selected[data-kind=region] .feature-shape,.map-feature.is-correct[data-kind=region] .feature-shape{fill:#9cbb7d}
 .feature-hit{fill:none;stroke:transparent;stroke-width:20;pointer-events:stroke}
 .feature-marker{fill:var(--paper);stroke:var(--green);stroke-width:2}
 .city-marker-leader{fill:none;stroke:var(--green);stroke-width:1.3}
@@ -135,7 +137,7 @@ $mapTitle = htmlspecialchars($map['title'], ENT_QUOTES, 'UTF-8');
 <aside class="remember"><span class="symbol" aria-hidden="true">!</span><p><?= htmlspecialchars($map['rule'], ENT_QUOTES, 'UTF-8') ?><br>Za správnou odpověď bez pomoci počítáme jen první pokus. Nápověda ani „Nevím“ nevadí — tato místa si pak můžeš zopakovat.</p></aside>
 <details class="map-sources"><summary>O mapě a zdrojích</summary>
 <p>Výběr učiva odpovídá základní orientaci v Česku. Mapa zobrazuje vybrané objekty a zjednodušené obrysy. Číslo je orientační značka; u řek a oblastí můžeš vybrat i samotný průběh nebo plochu. Nejde o přesnou turistickou mapu.</p>
-<p>Obrys státu: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth, public domain</a>. Města: © <a href="https://ags.cuzk.gov.cz/arcgis/rest/services/GEONAMES/Geonames/MapServer">ČÚZK – Geonames</a>. Řeky: © <a href="https://www.dibavod.cz/27/struktura-dibavod.html">VÚV TGM – DIBAVOD, A02</a>. Pohoří a národní parky: © <a href="https://data.nature.cz/">AOPK ČR</a>. Data ČÚZK a AOPK: <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno pro školní zobrazení (výběr, sloučení a zjednodušení geometrií). Podklady ověřeny 27. 11. 2026.</p>
+<p>Obrys státu: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth, public domain</a>. Města: © <a href="https://ags.cuzk.gov.cz/arcgis/rest/services/GEONAMES/Geonames/MapServer">ČÚZK – Geonames</a>. Řeky: © <a href="https://www.dibavod.cz/27/struktura-dibavod.html">VÚV TGM – DIBAVOD, A02</a>. Kraje: © <a href="https://gis.nature.cz/arcgis/rest/services/Aplikace/SpravCleneni/MapServer/0">ČÚZK, prostřednictvím AOPK ČR</a>. Pohoří a národní parky: © <a href="https://data.nature.cz/">AOPK ČR</a>. Data ČÚZK a AOPK: <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>; upraveno pro školní zobrazení (výběr, sloučení a zjednodušení geometrií). Podklady ověřeny 27. 11. 2026.</p>
 <p><a href="https://www.dibavod.cz/24/charakteristiky-toku-a-povodi-cr.html">Charakteristiky řek</a> · <a href="https://aopk.gov.cz/cs/velkoplosna-zvlaste-chranena-uzemi">Přehled národních parků</a> · <a href="https://gis.nature.cz/arcgis/rest/services/PrirodniPomery/Geomorfologie/MapServer">Geomorfologické členění</a></p>
 </details>
 <noscript><p>Pro učení a zkoušení na mapě zapni JavaScript.</p></noscript>

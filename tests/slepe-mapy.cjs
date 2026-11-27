@@ -3,7 +3,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const {MapQuiz,shuffled}=require(root+'/assets/slepa-mapa.js');
-for(const folder of ['mapa-mesta','mapa-reky','mapa-narodni-parky','mapa-pohori']) {
+for(const folder of ['mapa-mesta','mapa-reky','mapa-narodni-parky','mapa-pohori','mapa-kraje']) {
  const data=JSON.parse(fs.readFileSync(path.join(root,folder,'mapa.json'),'utf8'));
  assert.equal(new Set(data.items.map(i=>i.id)).size,data.items.length);
  for(const item of data.items) {
@@ -80,3 +80,20 @@ for(const folder of ['mapa-pohori','mapa-reky']) {
  }
 }
 console.log('Custom city subsets (1–35), excluded answers, retry distractors, empty selections and enriched facts OK');
+
+const regions=JSON.parse(fs.readFileSync(path.join(root,'mapa-kraje/mapa.json'),'utf8'));
+assert.equal(regions.items.length,14);
+assert.equal(new Set(regions.items.map(item=>item.nuts3)).size,14);
+for(const region of regions.items) {
+ assert.equal(region.kind,'region');
+ assert(region.areaKm2>0&&region.seat);
+ assert(region.details.some(([label])=>label==='Rozloha'));
+ assert(region.sources.some(source=>source.url.startsWith('https://csu.gov.cz/')));
+ assert(region.sources.some(source=>source.url.startsWith('https://cs.wikipedia.org/wiki/')));
+}
+const prague=regions.items.find(item=>item.nuts3==='CZ010');
+const central=regions.items.find(item=>item.nuts3==='CZ020');
+assert.equal(prague.areaKm2,496);
+assert(central.seat.includes('Praha')&&central.seat.includes('nepatří'));
+assert(central.path.split('Z').filter(Boolean).length>=2,'Central Bohemia must preserve the Prague hole');
+console.log('All 14 regions, Prague exception, supplementary facts and sources OK');

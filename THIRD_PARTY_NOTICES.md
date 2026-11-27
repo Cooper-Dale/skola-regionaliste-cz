@@ -21,6 +21,13 @@ Ověřeno 27. 11. 2026. Tento přehled vymezuje výjimky z kořenové licence MI
 - Potvrzení poskytovatele: [Geonames — úvod a podmínky distribuce](https://geoportal.cuzk.gov.cz/Default.aspx?mode=TextMeta&side=Geonames&text=Geonames_uvod).
 - Úpravy: výběr 35 měst, převod souřadnic do školního zobrazení, zaokrouhlení. Odsunutí číselných značek při zobrazení nemění uloženou zeměpisnou polohu.
 
+### ČÚZK — hranice krajů, služba AOPK ČR
+
+- Soubor: `mapa-kraje/mapa.json`, geometrie `path` a odvozené orientační značky `anchor`.
+- Atribuce: **© ČÚZK**; zveřejněno prostřednictvím AOPK ČR, služba [Správní členění — Kraj, vrstva 0](https://gis.nature.cz/arcgis/rest/services/Aplikace/SpravCleneni/MapServer/0). Metadata vrstvy výslovně uvádějí původ ČÚZK.
+- Podmínky otevřených správních jednotek: **CC BY 4.0**, [metadata ČÚZK — Územní správní jednotky](https://geoportal.cuzk.gov.cz/Default.aspx?mode=TextMeta&side=dSady_RUIAN&metadataID=CZ-00025712-CUZK_SERIES-MD_AU), [úplné znění licence](LICENSES/CC-BY-4.0.txt).
+- Úpravy: výběr 14 krajů, převod do zeměpisných souřadnic EPSG:4326 a školního SVG, zjednodušení hranic s tolerancí 0,55 obrazové jednotky a volba orientačních značek. Zachován otvor Středočeského kraje pro samostatnou Prahu. Ověřeno 27. 11. 2026.
+
 ### AOPK ČR — národní parky a geomorfologie
 
 - Soubory: `mapa-narodni-parky/mapa.json` a `mapa-pohori/mapa.json`, odvozené geometrie `path` a značky `anchor`.
