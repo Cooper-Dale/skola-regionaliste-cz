@@ -83,6 +83,8 @@ Při prvním přechodu nahraj `assets/common.css` i všechny čtyři upravené i
 
 Text patičky je pouze v **_includes/footer.php**; vzhled tříd `.site-footer`, `.site-footer-row` a `.site-footer-dedication` je v **assets/common.css**. Všechny stránky sdílí motto „Vlastním tempem. S chutí přijít věcem na kloub.“ a věnování „pro Radku s láskou Cooper 2026“. Rozcestník navíc předává počet pomůcek přes `$footerSummary`; ostatní stránky mají místo něj „Školní pomůcky“.
 
+Ve druhém řádku je vlevo podtržený odkaz „Zrcadlo zdrojového kódu na GitHubu“ na https://github.com/Cooper-Dale/skola-regionaliste-cz a vpravo věnování. Odkaz přebírá barvu patičky. Na úzkých displejích se řádek přirozeně zalomí a věnování se zarovná vlevo.
+
 Patičku načti na konci obsahu, těsně před `</main>`:
 
 ```php

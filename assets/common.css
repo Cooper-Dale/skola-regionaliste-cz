@@ -307,6 +307,11 @@ input[type=range] {
   margin:0;
 }
 
+.site-footer a {
+  color:inherit;
+  text-underline-offset:3px;
+}
+
 .site-footer-dedication {
   color:var(--ink);
   text-align:right;
