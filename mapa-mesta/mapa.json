@@ -1,0 +1,167 @@
+{
+  "title": "Slepá mapa: města",
+  "intro": "Poznej 13 krajských měst Česka. Nejdřív je prozkoumej, pak je zkus najít nebo pojmenovat.",
+  "items": [
+    {
+      "id": "praha",
+      "name": "Praha",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        327.3,
+        227.8
+      ],
+      "fact": "Hlavní město Česka. Leží ve středních Čechách na Vltavě.",
+      "hint": "Hledej ve středních Čechách."
+    },
+    {
+      "id": "brno",
+      "name": "Brno",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        590.5,
+        393.0
+      ],
+      "fact": "Krajské město Jihomoravského kraje. Leží na jihovýchodě Česka.",
+      "hint": "Hledej na jižní Moravě."
+    },
+    {
+      "id": "ostrava",
+      "name": "Ostrava",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        791.1,
+        274.1
+      ],
+      "fact": "Krajské město Moravskoslezského kraje. Leží na severovýchodě Česka, blízko Polska.",
+      "hint": "Hledej na severovýchodě, blízko polské hranice."
+    },
+    {
+      "id": "plzen",
+      "name": "Plzeň",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        202.5,
+        290.2
+      ],
+      "fact": "Krajské město Plzeňského kraje. Leží v západních Čechách.",
+      "hint": "Hledej v západních Čechách, jižně od Karlových Varů."
+    },
+    {
+      "id": "karlovy-vary",
+      "name": "Karlovy Vary",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        143.5,
+        202.5
+      ],
+      "fact": "Krajské město Karlovarského kraje. Leží na západě Čech při řece Ohři.",
+      "hint": "Hledej na západě Čech, severozápadně od Plzně."
+    },
+    {
+      "id": "usti-nad-labem",
+      "name": "Ústí nad Labem",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        282.1,
+        121.3
+      ],
+      "fact": "Krajské město Ústeckého kraje. Leží na severozápadě Čech na Labi.",
+      "hint": "Hledej v severozápadních Čechách, blízko Německa."
+    },
+    {
+      "id": "liberec",
+      "name": "Liberec",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        404.2,
+        101.0
+      ],
+      "fact": "Krajské město Libereckého kraje. Leží na severu Čech, poblíž Jizerských hor.",
+      "hint": "Hledej na severu Čech, východně od Ústí nad Labem."
+    },
+    {
+      "id": "hradec-kralove",
+      "name": "Hradec Králové",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        497.1,
+        204.8
+      ],
+      "fact": "Krajské město Královéhradeckého kraje. Leží ve východních Čechách, severně od Pardubic.",
+      "hint": "Hledej ve východních Čechách; ze dvou blízkých bodů je to ten severnější."
+    },
+    {
+      "id": "pardubice",
+      "name": "Pardubice",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        490.8,
+        236.4
+      ],
+      "fact": "Krajské město Pardubického kraje. Leží ve východních Čechách na Labi, jižně od Hradce Králové.",
+      "hint": "Hledej ve východních Čechách; ze dvou blízkých bodů je to ten jižnější.",
+      "labelAnchor": [
+        490.8,
+        278
+      ]
+    },
+    {
+      "id": "ceske-budejovice",
+      "name": "České Budějovice",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        334.1,
+        433.2
+      ],
+      "fact": "Krajské město Jihočeského kraje. Leží v jižních Čechách na Vltavě.",
+      "hint": "Hledej v jižních Čechách, západně od Jihlavy."
+    },
+    {
+      "id": "jihlava",
+      "name": "Jihlava",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        468.2,
+        355.2
+      ],
+      "fact": "Krajské město Kraje Vysočina. Leží mezi Prahou a Brnem, v oblasti Českomoravské vrchoviny.",
+      "hint": "Hledej přibližně mezi Prahou a Brnem."
+    },
+    {
+      "id": "olomouc",
+      "name": "Olomouc",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        667.3,
+        318.6
+      ],
+      "fact": "Krajské město Olomouckého kraje. Leží ve střední části Moravy na řece Moravě.",
+      "hint": "Hledej na střední Moravě, severovýchodně od Brna."
+    },
+    {
+      "id": "zlin",
+      "name": "Zlín",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        717.2,
+        386.6
+      ],
+      "fact": "Krajské město Zlínského kraje. Leží na východní Moravě, jižně od Ostravy.",
+      "hint": "Hledej na východní Moravě, jihovýchodně od Olomouce."
+    }
+  ],
+  "rule": "Praha je hlavní město a sídlo dvou krajů. Proto má Česko 14 krajů, ale jen 13 různých krajských měst. Sever je na mapě nahoře."
+}
