@@ -1,0 +1,94 @@
+{
+  "title": "Převody objemu",
+  "label": "Objem",
+  "intro": "Zadej objem a převáděj litry na menší i větší jednotky.",
+  "units": [
+    [
+      "hl",
+      "hektolitry",
+      2
+    ],
+    [
+      "dal",
+      "dekalitry",
+      1
+    ],
+    [
+      "l",
+      "litry",
+      0
+    ],
+    [
+      "dl",
+      "decilitry",
+      -1
+    ],
+    [
+      "cl",
+      "centilitry",
+      -2
+    ],
+    [
+      "ml",
+      "mililitry",
+      -3
+    ]
+  ],
+  "extra": [
+    [
+      "gal US",
+      "americké kapalné galony",
+      "3.785411784"
+    ],
+    [
+      "gal UK",
+      "britské galony",
+      "4.54609"
+    ]
+  ],
+  "examples": [
+    [
+      "1,5",
+      "l",
+      "ml"
+    ],
+    [
+      "250",
+      "ml",
+      "l"
+    ],
+    [
+      "2",
+      "hl",
+      "l"
+    ],
+    [
+      "3",
+      "dl",
+      "ml"
+    ]
+  ],
+  "otherExamples": [
+    [
+      "1",
+      "gal US",
+      "l"
+    ],
+    [
+      "1",
+      "gal UK",
+      "l"
+    ],
+    [
+      "10",
+      "l",
+      "gal US"
+    ],
+    [
+      "1",
+      "gal UK",
+      "gal US"
+    ]
+  ],
+  "rule": "Každý sousední krok znamená × 10 nebo ÷ 10. 1 l = 10 dl = 100 cl = 1 000 ml. Na menší jednotku posouvej čárku doprava, na větší doleva."
+}

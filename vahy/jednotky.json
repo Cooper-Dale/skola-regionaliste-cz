@@ -1,0 +1,114 @@
+{
+  "title": "Převody hmotnosti",
+  "label": "Hmotnost",
+  "intro": "Zadej hmotnost a převáděj od tun po miligramy. Sleduj posouvání desetinné čárky.",
+  "units": [
+    [
+      "t",
+      "tuny",
+      6
+    ],
+    [
+      "q",
+      "metrické centy",
+      5
+    ],
+    [
+      "kg",
+      "kilogramy",
+      3
+    ],
+    [
+      "hg",
+      "hektogramy",
+      2
+    ],
+    [
+      "dag",
+      "dekagramy",
+      1
+    ],
+    [
+      "g",
+      "gramy",
+      0
+    ],
+    [
+      "dg",
+      "decigramy",
+      -1
+    ],
+    [
+      "cg",
+      "centigramy",
+      -2
+    ],
+    [
+      "mg",
+      "miligramy",
+      -3
+    ]
+  ],
+  "extra": [
+    [
+      "lb",
+      "libry",
+      "453.59237"
+    ],
+    [
+      "oz",
+      "unce",
+      "28.349523125"
+    ],
+    [
+      "st",
+      "stone",
+      "6350.29318"
+    ]
+  ],
+  "examples": [
+    [
+      "1,5",
+      "kg",
+      "g"
+    ],
+    [
+      "250",
+      "g",
+      "kg"
+    ],
+    [
+      "2",
+      "t",
+      "kg"
+    ],
+    [
+      "5",
+      "dag",
+      "g"
+    ]
+  ],
+  "otherExamples": [
+    [
+      "1",
+      "lb",
+      "kg"
+    ],
+    [
+      "16",
+      "oz",
+      "lb"
+    ],
+    [
+      "1",
+      "st",
+      "kg"
+    ],
+    [
+      "1",
+      "kg",
+      "lb"
+    ]
+  ],
+  "rule": "Počítej místa, ne jen polohy posuvníku. 1 t = 10 q = 1 000 kg; 1 kg = 100 dag = 1 000 g. Mezi q a kg jsou dvě místa (× 100), mezi kg a g tři (× 1 000)."
+}

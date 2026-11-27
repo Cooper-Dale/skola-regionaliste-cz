@@ -1,0 +1,109 @@
+{
+  "title": "Převody délek",
+  "label": "Délka",
+  "intro": "Zadej délku a posuň čárku na pravítku. Kolik vyjde v jiné jednotce?",
+  "units": [
+    [
+      "km",
+      "kilometry",
+      3
+    ],
+    [
+      "hm",
+      "hektometry",
+      2
+    ],
+    [
+      "dam",
+      "dekametry",
+      1
+    ],
+    [
+      "m",
+      "metry",
+      0
+    ],
+    [
+      "dm",
+      "decimetry",
+      -1
+    ],
+    [
+      "cm",
+      "centimetry",
+      -2
+    ],
+    [
+      "mm",
+      "milimetry",
+      -3
+    ]
+  ],
+  "extra": [
+    [
+      "in",
+      "palce",
+      "0.0254"
+    ],
+    [
+      "ft",
+      "stopy",
+      "0.3048"
+    ],
+    [
+      "yd",
+      "yardy",
+      "0.9144"
+    ],
+    [
+      "mi",
+      "míle",
+      "1609.344"
+    ]
+  ],
+  "examples": [
+    [
+      "324",
+      "cm",
+      "m"
+    ],
+    [
+      "1,5",
+      "m",
+      "cm"
+    ],
+    [
+      "2,75",
+      "km",
+      "m"
+    ],
+    [
+      "5000",
+      "mm",
+      "m"
+    ]
+  ],
+  "otherExamples": [
+    [
+      "1",
+      "in",
+      "cm"
+    ],
+    [
+      "1",
+      "ft",
+      "cm"
+    ],
+    [
+      "1",
+      "mi",
+      "km"
+    ],
+    [
+      "10",
+      "cm",
+      "in"
+    ]
+  ],
+  "rule": "Každý sousední krok znamená × 10 nebo ÷ 10. Na menší jednotku posouvej čárku doprava, na větší doleva. Například 1,5 m = 150 cm."
+}

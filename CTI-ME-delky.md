@@ -1,5 +1,7 @@
 # Převody délek – sjednocený vzhled
 
+Aktualizace 27. 11. 2026: aktuální délky sdílejí šablonu a výpočet s novými převody hmotnosti a objemu. Pro úplný seznam potřebných souborů a nahrání použij **CTI-ME-prevody.md**; samotná výměna indexu již nestačí. Metrické převody zůstávají výchozí, další jednotky jsou pod menším tlačítkem.
+
 Ve složce s dosavadní pomůckou nahraď **index.php** novým souborem z `delky/index.php`. Vedle něj přidej `pomucka.json`. Používáš-li složku `delky`, stačí obsah balíčku nahrát do kořene webu a přepsat soubory ve stávající složce. Kořenový rozcestník nepřepisuj.
 
 Nová verze má stejný vzhled jako převody času, nahoře odkaz **← Všechny pomůcky** a označení **5. třída · Matematika**. Navíc obsahuje čtyři příklady na vyzkoušení a připomenutí násobení a dělení deseti. Posuvník a animované posouvání desetinné čárky zůstávají zachované, včetně přesných výpočtů bez zaokrouhlování.
