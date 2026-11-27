@@ -1,6 +1,6 @@
 {
   "title": "Slepá mapa: národní parky",
-  "intro": "Poznej všechny čtyři národní parky Česka. Všímej si, u které státní hranice leží.",
+  "intro": "Poznej všechny čtyři národní parky Česka. Prozkoumej jejich polohu, rozlohu, hlavní dominanty a typickou přírodu. Pak si vyzkoušej, kde leží a jak se jmenují.",
   "items": [
     {
       "id": "krkonossky-narodni-park",
@@ -12,7 +12,48 @@
         111.9
       ],
       "fact": "Na severovýchodě Čech při hranici s Polskem. Chrání přírodu Krkonoš; leží tu i Sněžka.",
-      "hint": "Hledej na severovýchodě Čech, na hranici s Polskem."
+      "hint": "Hledej na severovýchodě Čech, na hranici s Polskem.",
+      "details": [
+        [
+          "Rozloha",
+          "≈ 364 km²"
+        ],
+        [
+          "Vyhlášen",
+          "1963"
+        ],
+        [
+          "Hlavní dominanty",
+          "Sněžka, pramen Labe a Pančavský vodopád."
+        ],
+        [
+          "Typická příroda",
+          "Horské lesy, louky, rašeliniště a tundra na hřebenech – nízké rostliny přizpůsobené chladu."
+        ],
+        [
+          "Zapamatuj si",
+          "Nejstarší český národní park. Spoj si ho se Sněžkou a nejvyššími českými horami."
+        ]
+      ],
+      "detailNote": "Rozloha samotného národního parku bez ochranného pásma je zaokrouhlená na celé km² podle přehledu AOPK z roku 2025. Jiné zdroje mohou kvůli způsobu měření uvádět mírně odlišnou hodnotu.",
+      "sources": [
+        {
+          "title": "Správa parku – příroda a informace",
+          "url": "https://www.krnap.cz/"
+        },
+        {
+          "title": "AOPK / ÚÚR – rozlohy a roky vyhlášení (2025, PDF)",
+          "url": "https://www.uur.cz/media/cvsbmwwa/05-ochrana-prirody-a-krajiny-aktualizace-2025.pdf"
+        },
+        {
+          "title": "Dominanty parku",
+          "url": "https://www.krnap.cz/media/ngxjrtyr/krnap-05-raseliniste-final_w.pdf"
+        },
+        {
+          "title": "Wikipedie – další čtení",
+          "url": "https://cs.wikipedia.org/wiki/Krkonošský_národní_park"
+        }
+      ]
     },
     {
       "id": "narodni-park-sumava",
@@ -24,7 +65,48 @@
         437.3
       ],
       "fact": "Na jihozápadě Čech při hranici s Německem. Chrání šumavské lesy, rašeliniště i ledovcová jezera.",
-      "hint": "Hledej na jihozápadě Čech u Německa."
+      "hint": "Hledej na jihozápadě Čech u Německa.",
+      "details": [
+        [
+          "Rozloha",
+          "≈ 685 km²"
+        ],
+        [
+          "Vyhlášen",
+          "1991"
+        ],
+        [
+          "Hlavní dominanty",
+          "Plechý (nejvyšší bod parku), Plešné jezero a Povydří – údolí řeky Vydry."
+        ],
+        [
+          "Typická příroda",
+          "Rozsáhlé horské lesy, rašeliniště a jezera vytvořená ledovci."
+        ],
+        [
+          "Zapamatuj si",
+          "Největší český národní park. Spoj si ho s lesy, slatěmi (rašeliništi) a jezery."
+        ]
+      ],
+      "detailNote": "Rozloha samotného národního parku bez ochranného pásma je zaokrouhlená na celé km² podle přehledu AOPK z roku 2025. Jiné zdroje mohou kvůli způsobu měření uvádět mírně odlišnou hodnotu.",
+      "sources": [
+        {
+          "title": "Správa parku – příroda a informace",
+          "url": "https://www.npsumava.cz/priroda/zakladni-udaje/"
+        },
+        {
+          "title": "AOPK / ÚÚR – rozlohy a roky vyhlášení (2025, PDF)",
+          "url": "https://www.uur.cz/media/cvsbmwwa/05-ochrana-prirody-a-krajiny-aktualizace-2025.pdf"
+        },
+        {
+          "title": "Dominanty parku",
+          "url": "https://www.npsumava.cz/wp-content/uploads/2023/11/a_klidove_uzemi_raseliniste-1.pdf"
+        },
+        {
+          "title": "Wikipedie – další čtení",
+          "url": "https://cs.wikipedia.org/wiki/Národní_park_Šumava"
+        }
+      ]
     },
     {
       "id": "narodni-park-podyji",
@@ -36,7 +118,48 @@
         455.7
       ],
       "fact": "Na jižní Moravě u Znojma při hranici s Rakouskem. Chrání údolí řeky Dyje.",
-      "hint": "Hledej na jihu Moravy, na hranici s Rakouskem."
+      "hint": "Hledej na jihu Moravy, na hranici s Rakouskem.",
+      "details": [
+        [
+          "Rozloha",
+          "≈ 63 km²"
+        ],
+        [
+          "Vyhlášen",
+          "1991"
+        ],
+        [
+          "Hlavní dominanty",
+          "Zákruty řeky Dyje (meandry), vinice Šobes a zřícenina Nový Hrádek u Lukova."
+        ],
+        [
+          "Typická příroda",
+          "Hluboké říční údolí, zalesněné svahy, skály a slunné lesostepi s teplomilnými rostlinami."
+        ],
+        [
+          "Zapamatuj si",
+          "Nejmenší český národní park. Název ti napoví hlavní řeku: Podyjí → Dyje."
+        ]
+      ],
+      "detailNote": "Rozloha samotného národního parku bez ochranného pásma je zaokrouhlená na celé km² podle přehledu AOPK z roku 2025. Jiné zdroje mohou kvůli způsobu měření uvádět mírně odlišnou hodnotu.",
+      "sources": [
+        {
+          "title": "Správa parku – příroda a informace",
+          "url": "https://www.nppodyji.cz/"
+        },
+        {
+          "title": "AOPK / ÚÚR – rozlohy a roky vyhlášení (2025, PDF)",
+          "url": "https://www.uur.cz/media/cvsbmwwa/05-ochrana-prirody-a-krajiny-aktualizace-2025.pdf"
+        },
+        {
+          "title": "Dominanty parku",
+          "url": "https://www.npu.cz/cs/hrady-a-zamky/tipy-na-vylet/6230-za-vyhledy-a-jesterkami-na-vinici-sobes"
+        },
+        {
+          "title": "Wikipedie – další čtení",
+          "url": "https://cs.wikipedia.org/wiki/Národní_park_Podyjí"
+        }
+      ]
     },
     {
       "id": "narodni-park-ceske-svycarsko",
@@ -48,7 +171,44 @@
         79.8
       ],
       "fact": "Na severu Čech při hranici s Německem. Je známé pískovcovými skalami a Pravčickou bránou.",
-      "hint": "Hledej na severu Čech, u německé hranice."
+      "hint": "Hledej na severu Čech, u německé hranice.",
+      "details": [
+        [
+          "Rozloha",
+          "≈ 79 km²"
+        ],
+        [
+          "Vyhlášen",
+          "2000"
+        ],
+        [
+          "Hlavní dominanty",
+          "Pravčická brána, Jetřichovické stěny a soutěsky říčky Kamenice."
+        ],
+        [
+          "Typická příroda",
+          "Pískovcové skály, skalní města, hluboké rokle a lesy."
+        ],
+        [
+          "Zapamatuj si",
+          "Nejmladší ze čtyř českých národních parků. Spoj si ho s pískovcem a Pravčickou bránou."
+        ]
+      ],
+      "detailNote": "Rozloha samotného národního parku bez ochranného pásma je zaokrouhlená na celé km² podle přehledu AOPK z roku 2025. Jiné zdroje mohou kvůli způsobu měření uvádět mírně odlišnou hodnotu.",
+      "sources": [
+        {
+          "title": "Správa parku – příroda a informace",
+          "url": "https://www.npcs.cz/geologie"
+        },
+        {
+          "title": "AOPK / ÚÚR – rozlohy a roky vyhlášení (2025, PDF)",
+          "url": "https://www.uur.cz/media/cvsbmwwa/05-ochrana-prirody-a-krajiny-aktualizace-2025.pdf"
+        },
+        {
+          "title": "Wikipedie – další čtení",
+          "url": "https://cs.wikipedia.org/wiki/Národní_park_České_Švýcarsko"
+        }
+      ]
     }
   ],
   "rule": "Národní park není totéž co CHKO. Krkonoše jsou pohoří; Krkonošský národní park chrání jen vymezenou část území. Očíslované značky pomáhají vybrat i malý park."
