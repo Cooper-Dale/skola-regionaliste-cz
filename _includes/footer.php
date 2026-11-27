@@ -1,4 +1,11 @@
 <footer class="site-footer">
+  <div class="theme-switcher" id="theme-switcher" hidden>
+    <label for="site-theme">Vzhled</label>
+    <select id="site-theme">
+      <option value="paper">Papír</option>
+      <option value="minecraft">Kostičky · Minecraft</option>
+    </select>
+  </div>
   <div class="site-footer-row">
     <p><?= htmlspecialchars($footerSummary ?? 'Školní pomůcky', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?></p>
     <p>Vlastním tempem. S chutí přijít věcem na kloub.</p>

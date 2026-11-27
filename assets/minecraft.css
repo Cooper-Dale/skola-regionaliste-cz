@@ -1,0 +1,82 @@
+/* Original CSS-only block theme, inspired by Minecraft; no game assets or fonts. */
+html[data-theme="minecraft"] {
+  --background:#e0d4bd;
+  --grid:#5b463017;
+  --panel-border:#5d6550;
+  --panel-radius:0px;
+  --font-heading:ui-monospace,"Cascadia Mono",Consolas,monospace;
+  --ink:#25351f;
+  --muted:#4e5c43;
+  --green:#304b25;
+  --paper:#f4f1e4;
+  --line:#a7ad95;
+  --gold:#ffe084;
+}
+
+html[data-theme="minecraft"] body {
+  background-image:linear-gradient(90deg,#ffffff1c 50%,transparent 50%),linear-gradient(#5b46300b 50%,transparent 50%);
+  background-size:32px 32px,64px 64px;
+  border-top:8px solid #5b873b;
+}
+
+html[data-theme="minecraft"] :is(h1,h2,h3,.equation) {
+  letter-spacing:-.035em;
+}
+
+html[data-theme="minecraft"] h1 {
+  font-size:clamp(32px,5.7vw,54px);
+  line-height:1.18;
+  overflow-wrap:anywhere;
+  text-shadow:2px 2px 0 #ffffffb3;
+}
+
+html[data-theme="minecraft"] :is(.panel,.card,.remember,.empty,.tag,.grade,.icon,.brand-icon,button,input:not([type=range]):not([type=checkbox]):not([type=radio]),select) {
+  border-radius:0;
+}
+
+html[data-theme="minecraft"] :is(.panel,.card) {
+  border:2px solid var(--panel-border);
+  box-shadow:4px 4px 0 #4b493839;
+}
+
+html[data-theme="minecraft"] .card {
+  border-top:7px solid #5b873b;
+}
+
+html[data-theme="minecraft"] .card:hover {
+  box-shadow:4px 6px 0 #4b493852;
+}
+
+html[data-theme="minecraft"] .board {
+  border-bottom:4px solid #20331a;
+  background-image:linear-gradient(90deg,#ffffff04 50%,transparent 50%);
+  background-size:32px 32px;
+}
+
+html[data-theme="minecraft"] :is(button,.theme-switcher select) {
+  box-shadow:inset 2px 2px 0 #ffffff6b,inset -2px -2px 0 #00000026;
+}
+
+html[data-theme="minecraft"] button:active:not(:disabled) {
+  box-shadow:inset 2px 2px 0 #00000026,inset -2px -2px 0 #ffffff6b;
+}
+
+html[data-theme="minecraft"] :is(.tag,.grade) {
+  background:#dce8cb;
+  border-color:#778b5d;
+}
+
+html[data-theme="minecraft"] .remember {
+  border:2px solid #a58a42;
+  background:#f4e7b5;
+  box-shadow:3px 3px 0 #715c2526;
+}
+
+html[data-theme="minecraft"] :focus-visible {
+  outline:3px solid #246fa8;
+  outline-offset:4px;
+}
+
+@media print {
+  .theme-switcher { display:none; }
+}

@@ -19,6 +19,14 @@ Délky i čas mají návrat na rozcestník a štítek „5. třída · Matematik
 
 Vyjmenovaná slova mají předmět Čeština a pořadí 30. Zobrazují vždy jednu řadu B/L/M/P/S/V/Z a umožňují skrýt všechna slova, odkrývat po jednom i přepínat šipkami. Školní výběr je ověřen podle [Internetové jazykové příručky ÚJČ](https://prirucka.ujc.cas.cz/?id=100); řady mohou být v konkrétní učebnici uspořádané jinak.
 
+## Volitelný kostičkový vzhled
+
+Na všech stránkách je nad navigací společný přepínač **Vzhled: Papír / Kostičky · Minecraft**. Papír je výchozí. Volbu si pamatuje místní úložiště `skola-theme`; při zakázaném úložišti funguje přepnutí po dobu návštěvy stránky. Bez JavaScriptu zůstává původní vzhled a ovládání je skryté.
+
+Vlastní alternativní styl je v `assets/minecraft.css`, omezený atributem `html[data-theme="minecraft"]`. Používá hranaté panely, travnatě zelené hrany, jemné blokové pozadí, plastická tlačítka a místní neproporcionální písmo nadpisů. Běžný text zůstává dobře čitelný. Nemění geometrii SVG ani barevné rozlišení správných odpovědí a nápovědy. Neobsahuje převzaté herní textury, loga ani fonty.
+
+Načtení zajišťuje `_includes/theme.php` přes existující společný head include `_includes/favicon.php`. `assets/theme.js` nastaví uloženou volbu ještě v hlavičce, po načtení přesune ovládání ze společné patičky nad navigaci a synchronizuje otevřené panely prohlížeče. Odkazy na oba soubory mají `filemtime`. Základní vzhled přepínače patří do `assets/common.css`; jeho obsah do `_includes/footer.php`. Při nasazování přenes všechny uvedené soubory společně.
+
 # Společný vzhled
 
 Verze 3 · 26. 11. 2026. Navazovat na převody délek a času. Jediný aktuální zdroj společných stylů je **assets/common.css**. Rozcestník i všechny pomůcky jej načítají odkazem; společné CSS nekopíruj do stránek. Vlastní styly rozcestníku a specifické nákresy nebo ovládání pomůcek zůstávají v jejich `<style>`. Výchozí kostra je níže v tomto dokumentu.

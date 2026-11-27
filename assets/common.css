@@ -286,6 +286,28 @@ input[type=range] {
 }
 
 /* Společná patička; obsah je v _includes/footer.php. */
+.theme-switcher {
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:12px 0 16px;
+  font-size:13px;
+}
+
+.theme-switcher label { font-size:13px; }
+.theme-switcher select {
+  max-width:100%;
+  min-height:36px;
+  padding:5px 9px;
+  border:1px solid var(--line);
+  border-radius:7px;
+  background:var(--paper);
+  color:var(--ink);
+  font:inherit;
+}
+
 .site-footer {
   display:grid;
   gap:12px;
