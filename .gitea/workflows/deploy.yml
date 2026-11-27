@@ -25,6 +25,8 @@ jobs:
           mkdir -p "$deploy_dir"
           git archive --format=tar HEAD | tar -x -C "$deploy_dir" \
             --exclude='.git*' --exclude='*.md' --exclude='*.MD' --exclude='config.local.php'
+          git show HEAD:THIRD_PARTY_NOTICES.md > "$deploy_dir/THIRD_PARTY_NOTICES.txt"
+          test -s "$deploy_dir/THIRD_PARTY_NOTICES.txt"
           test -f "$deploy_dir/index.php"
           test ! -e "$deploy_dir/.git"
           test ! -e "$deploy_dir/.gitea"

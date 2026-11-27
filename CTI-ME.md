@@ -46,6 +46,8 @@ Na začátku `index.php` změň `$rocnik = 5;` na `$rocnik = 6;`. Ročník je po
 
 ## Provoz
 
+Licence původního kódu a vlastního obsahu je v `LICENSE` (MIT); převzaté podklady jsou vymezené v `THIRD_PARTY_NOTICES.md` a plná znění použitých CC licencí v `LICENSES/`. Nasazení přidává obsah tohoto přehledu do kořene webu také jako `THIRD_PARTY_NOTICES.txt`, přestože ostatní Markdown dokumentaci vynechává. DIBAVOD A02 má výslovně evidovanou nedoloženou licenci, nikoli MIT nebo domnělé CC oprávnění.
+
 Určeno pro PHP 7.4 a novější (včetně PHP 8.x). Pomůcky se pouze čtou jako text, jejich PHP se při sestavování nabídky nespouští. Rozcestník neobsahuje přihlašování ani nahrávání souborů; pomůcky přidáváš jako dosud přes správu hostingu nebo FTP.
 
 V `.gitea/workflows/deploy.yml` je nastavené automatické nasazení na WEDOS po pushi do větve `main`, přímo do kořene FTP účtu (`/`), včetně složky `assets/`. Nejprve se pomocí `git archive` připraví čistý balíček z aktuálního commitu, bez `.git*`, `.gitea*`, Markdown dokumentace a `config.local.php`. Kontrola před přenosem ověří, že balíček obsahuje `index.php` a neobsahuje `.git` ani `.gitea`. FTP se potom přesně zrcadlí z tohoto balíčku: `--delete` odstraní vše, co na serveru zbývá navíc, včetně starých kopií `.git` a `.gitea`. Kořen FTP účtu je vyhrazený tomuto webu. Lokální úprava sama nasazení nespouští.

@@ -1,6 +1,8 @@
 # Instrukce projektu Skolní pomůcky
 
 Projekt: https://chatgpt.com/g/g-p-6b080927c0288191a774b0978b040258/project
+
+Hlavní Git repozitář je Gitea (`origin`); https://github.com/Cooper-Dale/skola-regionaliste-cz je jeho zrcadlo (`github`). Při autorizovaném odeslání dalších změn udržuj shodný `main` v obou repozitářích. Nasazování na WEDOS spouští pouze Gitea. Historii nepřepisuj a interní sledovací reference neposílej pomocí `git push --mirror`. Původní kód a vlastní obsah projektu mají MIT; výjimky převzatých podkladů jsou v `THIRD_PARTY_NOTICES.md`. Podklady s nedoloženými právy nepřelicencovávej pod MIT.
 Web: http://skola.regionaliste.cz/ · hosting WEDOS · aktuálně 5. třída.
 
 Text níže lze vložit do pole instrukcí projektu. Tento dokument a „Grafika a soubory“ lze přidat i mezi soubory projektu. Jejich samotné uložení nepředstavuje změnu nastavení projektu ani nahrání na web.
