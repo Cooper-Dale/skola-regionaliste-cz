@@ -4,7 +4,7 @@
 
 | Složka | Obsah | Pořadí |
 | --- | --- | --- |
-| `mapa-mesta/` | 13 krajských měst | 80 |
+| `mapa-mesta/` | 35 měst, z toho 13 krajských; vlastní výběr učiva | 80 |
 | `mapa-reky/` | Labe, Vltava, Ohře, Berounka, Sázava, Otava, Lužnice, Morava, Dyje, Odra | 90 |
 | `mapa-narodni-parky/` | Krkonošský NP, NP Šumava, NP Podyjí, NP České Švýcarsko | 100 |
 | `mapa-pohori/` | Šumava, Český les, Krušné hory, Jizerské hory, Krkonoše, Orlické hory, Králický Sněžník, Hrubý Jeseník, Moravskoslezské Beskydy, Bílé Karpaty | 110 |
@@ -13,10 +13,22 @@
 
 - **Učím se:** výběr značky nebo názvu zobrazí název, polohu a krátkou orientační informaci. Názvy lze odkrýt všechny najednou.
 - **Najdi na mapě:** zadaný název se hledá kliknutím na objekt, značku nebo velké tlačítko s příslušným číslem pod mapou. Čísla značek se v každém novém kole promíchají, aby se dítě neučilo pouhé přiřazení čísla k názvu.
-- **Poznej název:** zvýrazněný objekt se pojmenovává výběrem ze čtyř názvů. Ostatní objekty zůstávají pro orientaci na mapě tlumené.
+- **Poznej název:** zvýrazněný objekt se pojmenovává výběrem až ze čtyř názvů. Při výběru méně než čtyř měst se nabídka přizpůsobí počtu vybraných měst. Ostatní vybrané objekty zůstávají pro orientaci na mapě tlumené.
 - Každý objekt se v jednom kole ptá právě jednou v náhodném pořadí. Hodnotí se pouze první odpověď. Nápověda se eviduje jako pomoc; „Nevím“ ukáže správné místo i vysvětlení. Opakovaný klik nemění skóre.
 - Na konci se samostatně uvádí počet správných odpovědí bez pomoci a seznam k zopakování. Cílené opakování zahrne jen chybné a napovězené objekty; nové celé kolo opět všechny.
-- Žádný časový limit, známkování, přihlašování ani přenos výsledků. Obnovení stránky začne znovu učením.
+- Žádný časový limit, známkování, přihlašování ani přenos výsledků. Obnovení stránky začne znovu učením. Vlastní výběr měst si prohlížeč pamatuje v místním úložišti; výsledky se neukládají. Při zakázaném úložišti výběr funguje alespoň po dobu návštěvy.
+
+### Rozšíření měst a údaje při učení
+
+U měst je rozbalovací výběr s jednotlivými zaškrtávátky, hledáním bez diakritiky a předvolbami Krajská města / Všechna / Žádná. Výchozí zůstává třináct krajských měst; navíc jsou Cheb, Děčín, Teplice, Most, Kladno, Mladá Boleslav, Kolín, Kutná Hora, Tábor, Písek, Český Krumlov, Třebíč, Znojmo, Břeclav, Uherské Hradiště, Opava, Frýdek-Místek, Přerov, Prostějov, Litomyšl, Jindřichův Hradec a Kroměříž. Vyhledání souřadnic z Geonames rozlišuje města od stejnojmenných obcí (zejména Písek a Kladno).
+
+Použít výběr potvrdí zaškrtnuté položky a začne nové učení. Výběr musí mít alespoň jednu položku. Nevybraná města se neobjevují v mapě, v učení, otázkách ani nabízených odpovědích. Při opakování chyb jsou otázky jen z chybných položek, ale rozlišovací nabídka může obsahovat i ostatní města z původního výběru. U hustých skupin jsou číselné značky mírně odsunuté a spojené s tečkou skutečné polohy; názvy mají odkazové čáry a automatické rozestupy.
+
+Pohoří uvádějí nejvyšší vrchol na českém území a nadmořskou výšku v celých metrech. U Šumavy a Jizerských hor je výslovně odlišena česká část od celého přeshraničního pohoří. Sněžka má aktuální údaj 1 603 m; starší 1 602 m je vysvětlený jako údaj měřického bodu. Každé pohoří obsahuje odkaz na konkrétní zdroj.
+
+Řeky mají délku celého toku (s výslovným uvedením zahrnutých či nezahrnutých zdrojnic), pramen nebo vznik soutokem a ústí s lokalitou a přijímající řekou; Labe a Odra ústí do moře. Délky jsou orientační, označené ≈, zaokrouhlené na celé kilometry a opatřené zdrojem. Nejde o délku modré čáry v mapě, která znázorňuje jen české úseky. Zvláště Vltava je uvedena včetně Teplé Vltavy; Berounka bez Mže, Otava bez Vydry a Dyje včetně Moravské Dyje. Odlišná měření a zahrnutí zdrojnic mohou vést k jiným údajům v učebnicích. Zdroje: charakteristiky VÚV, MKOL pro Labe, ČVUT pro Vltavu, krajský povodňový plán pro Ohři, Povodí Moravy pro Moravu, obec Majdalena pro Lužnici, Univerzita Palackého pro Dyji a mezinárodní komise pro Odru. Přímé odkazy jsou u jednotlivých řek.
+
+Údaje se zobrazují v režimu učení a po zodpovězení otázky, aby před odpovědí neprozrazovaly řešení. Data národních parků se nemění.
 
 Mapa má přiblížení, vlastní posuv a obnovení celého pohledu. Objekty fungují i klávesami Tab, Enter a mezerník; pod mapou jsou alternativní velká tlačítka. Ve zkoušení názvy nejsou v přístupných názvech značek před odpovědí. Výsledek a nápověda se oznamují i čtečce obrazovky.
 

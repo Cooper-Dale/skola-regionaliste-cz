@@ -39,6 +39,8 @@ $mapTitle = htmlspecialchars($map['title'], ENT_QUOTES, 'UTF-8');
 .map-feature[data-kind=park] .feature-shape{fill:#aacda0;stroke:#487c49;stroke-width:2}
 .feature-hit{fill:none;stroke:transparent;stroke-width:20;pointer-events:stroke}
 .feature-marker{fill:var(--paper);stroke:var(--green);stroke-width:2}
+.city-marker-leader{fill:none;stroke:var(--green);stroke-width:1.3}
+.city-location-dot{fill:var(--green)}
 .feature-number{fill:var(--ink);font:700 21px var(--font-body);text-anchor:middle;dominant-baseline:central;pointer-events:none}
 .map-feature.is-selected .feature-shape,.map-feature.is-correct .feature-shape{stroke:var(--green);stroke-width:5}
 .map-feature.is-selected[data-kind=mountain] .feature-shape,.map-feature.is-selected[data-kind=park] .feature-shape,
@@ -57,7 +59,7 @@ $mapTitle = htmlspecialchars($map['title'], ENT_QUOTES, 'UTF-8');
 .map-study p{margin:0}
 .map-study-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
 .map-study-list button{font-size:14px;min-height:44px;text-align:left}
-.map-study-list button[aria-pressed=true]{border:2px solid var(--green);background:#e8efdc}
+.map-study-list button[aria-pressed=true]{border:2px solid var(--green);background:#e8efdc;color:var(--ink)}
 .map-answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .map-answers .map-button{text-align:left;overflow-wrap:anywhere}
 .map-answers .chosen-wrong{border:2px dashed #883b28}
@@ -76,11 +78,34 @@ $mapTitle = htmlspecialchars($map['title'], ENT_QUOTES, 'UTF-8');
 .map-sources summary{cursor:pointer;font-weight:650}
 .map-sources a{color:inherit;text-underline-offset:3px}
 .map-sources p{margin:9px 0}
+.place-details{margin:14px 0 0;display:grid;grid-template-columns:minmax(100px,180px) minmax(0,1fr);gap:8px 14px;font-size:15px}
+.place-details dt{font-weight:700}.place-details dd{margin:0;overflow-wrap:anywhere}
+.detail-note,.detail-sources{font-size:13px;color:var(--muted);margin:12px 0 0!important}
+.detail-sources a{color:inherit;text-underline-offset:3px}
+.city-selection{padding:16px 20px;margin:0 0 18px}
+.city-selection summary{cursor:pointer;font-weight:700}
+.city-selection .map-actions{margin:12px 0}
+.city-search{display:block;width:100%;margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:16px}
+.city-checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px;max-height:300px;overflow:auto;padding:5px}
+.city-checks label{display:flex;align-items:center;gap:9px;min-height:44px;font-size:14px;font-weight:500}
+.city-checks input{width:18px;height:18px;accent-color:var(--green);flex-shrink:0}
+.city-selection p{font-size:14px;color:var(--muted);margin:10px 0}
+@media(max-width:600px){.city-checks{grid-template-columns:repeat(2,minmax(0,1fr))}.place-details{grid-template-columns:1fr;gap:3px}.place-details dd{margin-bottom:8px}}
 @media(max-width:500px){.map-modes{gap:6px}.map-modes button{flex:1 1 130px}.map-answers{grid-template-columns:1fr}.map-label{font-size:22px}.map-tools{padding:10px 12px}.map-study-list{max-height:230px;overflow:auto}.map-neighbour{font-size:21px}}
 </style></head>
 <body><main>
 <nav class="top" aria-label="Navigace"><a class="back" href="../">← Všechny pomůcky</a><span class="tag">5. třída · Vlastivěda</span></nav>
 <header><h1><?= $mapTitle ?></h1><p class="intro"><?= htmlspecialchars($map['intro'], ENT_QUOTES, 'UTF-8') ?></p></header>
+<?php if (!empty($map['selectable'])): ?>
+<details class="panel city-selection" id="city-selection"><summary id="city-selection-summary">Vyber města k učení a procvičování</summary>
+<p>Zaškrtni města podle své učebnice. Použití výběru začne nové učení. Výběr si tento prohlížeč zapamatuje.</p>
+<div class="map-actions"><button type="button" class="map-button" id="select-regional">Krajská města</button><button type="button" class="map-button" id="select-all">Všechna</button><button type="button" class="map-button" id="select-none">Žádná</button></div>
+<label for="city-search">Najdi město ve výběru</label><input type="search" class="city-search" id="city-search" placeholder="Název města…" autocomplete="off">
+<div class="city-checks" id="city-checks" role="group" aria-label="Města zařazená do procvičování"></div>
+<p id="selection-count" role="status" aria-live="polite"></p><p id="selection-empty" hidden>Vyber alespoň jedno město.</p>
+<button type="button" class="map-button primary" id="apply-selection">Použít výběr</button>
+</details>
+<?php endif; ?>
 <div class="map-modes" role="group" aria-label="Jak chceš pracovat?">
 <button type="button" class="map-button" data-mode="study" aria-pressed="true">Učím se</button>
 <button type="button" class="map-button" data-mode="find" aria-pressed="false">Najdi na mapě</button>
@@ -97,11 +122,12 @@ $mapTitle = htmlspecialchars($map['title'], ENT_QUOTES, 'UTF-8');
 <g id="map-features"></g><g class="map-label-layer" id="map-label-layer" aria-hidden="true"></g>
 </svg></div>
 <p class="map-caption">Čísla označují místa pro výběr. Mapu si můžeš přiblížit a posouvat. Značky lze vybrat i klávesami Tab a Enter.</p>
-<section class="map-study" id="map-study" aria-label="Učení"><h3 id="place-name">Kde začít?</h3><p id="place-fact" role="status" aria-live="polite">Vyber si jedno místo. Pak si zkus vybavit, kde leží, a přejdi na zkoušení.</p><div class="map-study-list" id="map-study-list" aria-label="Místa k prozkoumání"></div></section>
+<section class="map-study" id="map-study" aria-label="Učení"><h3 id="place-name">Kde začít?</h3><p id="place-fact" role="status" aria-live="polite">Vyber si jedno místo. Pak si zkus vybavit, kde leží, a přejdi na zkoušení.</p><div id="place-details"></div><div class="map-study-list" id="map-study-list" aria-label="Místa k prozkoumání"></div></section>
 <section class="map-answer" id="map-answer" aria-label="Tvoje odpověď" hidden>
 <div class="map-answers" id="map-answers"></div>
 <p id="map-hint" role="status" aria-live="polite" hidden></p>
 <p class="map-feedback" id="map-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+<div id="answer-details"></div>
 <div class="map-actions"><button type="button" class="map-button" id="give-hint">Nápověda</button><button type="button" class="map-button" id="show-answer">Nevím, ukázat</button><button type="button" class="map-button primary" id="next-question" hidden>Další otázka</button></div>
 </section>
 </section>

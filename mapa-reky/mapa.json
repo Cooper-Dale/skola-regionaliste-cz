@@ -1,6 +1,6 @@
 {
   "title": "Slepá mapa: řeky",
-  "intro": "Poznej 10 hlavních řek Česka podle jejich toku. Sleduj, kudy tečou a kde se spojují.",
+  "intro": "Poznej 10 hlavních řek Česka. U každé zjistíš délku, kde pramení a kde a do čeho se vlévá.",
   "items": [
     {
       "id": "labe",
@@ -12,7 +12,33 @@
         234.8
       ],
       "fact": "Pramení v Krkonoších. U Mělníka přijímá Vltavu a přes Německo pokračuje do Severního moře.",
-      "hint": "Hledej v severní polovině Čech. Z východních Čech míří k severozápadu."
+      "hint": "Hledej v severní polovině Čech. Z východních Čech míří k severozápadu.",
+      "lengthKm": 1094,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 1 094 km (celý tok až k moři)"
+        ],
+        [
+          "Pramen / vznik",
+          "Labská louka v Krkonoších, poblíž Špindlerova Mlýna."
+        ],
+        [
+          "Ústí / soutok",
+          "Severní moře u Cuxhavenu v Německu; neústí do další řeky."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "MKOL – plán povodí Labe",
+          "url": "https://www.ikse-mkol.org/fileadmin/media/user_upload/CZ/06_Publikace/02_Ochrana%20pred%20povodnemi/2021_MKOL-MPpZPR_Aktualizace.pdf"
+        },
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_001_labe_1.tif"
+        }
+      ]
     },
     {
       "id": "vltava",
@@ -24,7 +50,33 @@
         278.8
       ],
       "fact": "Pramení na Šumavě, protéká Českými Budějovicemi i Prahou a u Mělníka se vlévá do Labe.",
-      "hint": "Hledej řeku procházející od jihu středními Čechami."
+      "hint": "Hledej řeku procházející od jihu středními Čechami.",
+      "lengthKm": 430,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 430 km (včetně Teplé Vltavy)"
+        ],
+        [
+          "Pramen / vznik",
+          "Teplá Vltava: svah Černé hory na Šumavě, u Kvildy. Vlastní Vltava vzniká spojením Teplé a Studené Vltavy u Volar."
+        ],
+        [
+          "Ústí / soutok",
+          "Mělník → Labe."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "ČVUT – Vltava",
+          "url": "https://vltava.fsv.cvut.cz/reka.html"
+        },
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_023_vltava_1.tif"
+        }
+      ]
     },
     {
       "id": "ohre",
@@ -36,7 +88,33 @@
         178.0
       ],
       "fact": "Přitéká z Německa. Teče přes Karlovy Vary a u Litoměřic se vlévá do Labe.",
-      "hint": "Hledej v severozápadních Čechách, mezi Karlovými Vary a Litoměřicemi."
+      "hint": "Hledej v severozápadních Čechách, mezi Karlovými Vary a Litoměřicemi.",
+      "lengthKm": 300,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 300 km (celý tok včetně německé části)"
+        ],
+        [
+          "Pramen / vznik",
+          "Smrčiny v Německu, svah Schneebergu u města Weißenstadt."
+        ],
+        [
+          "Ústí / soutok",
+          "Litoměřice → Labe."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "Povodňový plán Karlovarského kraje",
+          "url": "https://webmap.kr-karlovarsky.cz/dpp/pub_4103/hydrologicka_charakteristika_ohre.htm"
+        },
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_060_ohre_1.tif"
+        }
+      ]
     },
     {
       "id": "berounka",
@@ -48,7 +126,29 @@
         248.8
       ],
       "fact": "Vzniká v Plzni soutokem Mže a Radbuzy. U Prahy se vlévá do Vltavy.",
-      "hint": "Hledej v západních a středních Čechách mezi Plzní a Prahou."
+      "hint": "Hledej v západních a středních Čechách mezi Plzní a Prahou.",
+      "lengthKm": 139,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 139 km (od soutoku v Plzni; bez Mže)"
+        ],
+        [
+          "Pramen / vznik",
+          "Nemá vlastní pramen: vzniká v Plzni soutokem Mže a Radbuzy."
+        ],
+        [
+          "Ústí / soutok",
+          "Praha, oblast Lahovic a Zbraslavi → Vltava."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_051_berounka_1.tif"
+        }
+      ]
     },
     {
       "id": "sazava",
@@ -60,7 +160,29 @@
         291.3
       ],
       "fact": "Teče z Vysočiny do středních Čech a u Davle se vlévá do Vltavy.",
-      "hint": "Hledej jižně od Prahy; od Vysočiny míří k Vltavě."
+      "hint": "Hledej jižně od Prahy; od Vysočiny míří k Vltavě.",
+      "lengthKm": 226,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 226 km (celý tok)"
+        ],
+        [
+          "Pramen / vznik",
+          "Českomoravská vrchovina, oblast Kamenného vrchu severně od Žďáru nad Sázavou; protéká rybníkem Velké Dářko."
+        ],
+        [
+          "Ústí / soutok",
+          "Davle → Vltava."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_042_sazava_1.tif"
+        }
+      ]
     },
     {
       "id": "otava",
@@ -72,7 +194,29 @@
         379.0
       ],
       "fact": "Vzniká na Šumavě soutokem Vydry a Křemelné. Protéká Pískem a vlévá se do Vltavy.",
-      "hint": "Hledej v jihozápadních Čechách, západně od Vltavy."
+      "hint": "Hledej v jihozápadních Čechách, západně od Vltavy.",
+      "lengthKm": 112,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 112 km (od soutoku u Čeňkovy Pily; bez Vydry)"
+        ],
+        [
+          "Pramen / vznik",
+          "Nemá vlastní pramen: vzniká na Šumavě u Čeňkovy Pily soutokem Vydry a Křemelné."
+        ],
+        [
+          "Ústí / soutok",
+          "U hradu Zvíkov, poblíž Zvíkovského Podhradí → Vltava (nádrž Orlík)."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_034_otava_1.tif"
+        }
+      ]
     },
     {
       "id": "luznice",
@@ -84,7 +228,33 @@
         391.4
       ],
       "fact": "Protéká Táborem a u Týna nad Vltavou se vlévá do Vltavy.",
-      "hint": "Hledej v jižních Čechách, východně od Vltavy."
+      "hint": "Hledej v jižních Čechách, východně od Vltavy.",
+      "lengthKm": 208,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 208 km (celý tok včetně rakouské části)"
+        ],
+        [
+          "Pramen / vznik",
+          "Rakouská část Novohradských hor, u obce Karlstift."
+        ],
+        [
+          "Ústí / soutok",
+          "U Neznašova a obce Hosty, poblíž Týna nad Vltavou → Vltava."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "Obec Majdalena – Lužnice",
+          "url": "https://majdalena.cz/luznice/"
+        },
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_027_luznice_1.tif"
+        }
+      ]
     },
     {
       "id": "morava",
@@ -96,7 +266,33 @@
         421.3
       ],
       "fact": "Pramení pod Králickým Sněžníkem. Protéká Olomoucí a pokračuje na jih do Dunaje.",
-      "hint": "Hledej dlouhou řeku ve východní části Česka, která teče převážně k jihu."
+      "hint": "Hledej dlouhou řeku ve východní části Česka, která teče převážně k jihu.",
+      "lengthKm": 354,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 354 km (celý tok až k Dunaji)"
+        ],
+        [
+          "Pramen / vznik",
+          "Pod vrcholem Králického Sněžníku, poblíž Dolní Moravy."
+        ],
+        [
+          "Ústí / soutok",
+          "Bratislava-Děvín, na hranici Slovenska a Rakouska → Dunaj."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "Povodí Moravy",
+          "url": "https://www.pmo.cz/cz/o-podniku/vyznamne-vodni-toky/"
+        },
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_074_morava_1.tif"
+        }
+      ]
     },
     {
       "id": "dyje",
@@ -108,7 +304,33 @@
         460.5
       ],
       "fact": "Teče podél části hranice s Rakouskem. Protéká Znojmem a ústí do Moravy.",
-      "hint": "Hledej na jihu Moravy, při rakouské hranici."
+      "hint": "Hledej na jihu Moravy, při rakouské hranici.",
+      "lengthKm": 306,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 306 km (včetně Moravské Dyje)"
+        ],
+        [
+          "Pramen / vznik",
+          "Vlastní Dyje vzniká u Raabs an der Thaya v Rakousku soutokem Moravské a Rakouské Dyje. Moravská Dyje pramení u Panenské Rozsíčky na Vysočině."
+        ],
+        [
+          "Ústí / soutok",
+          "Jižně od Lanžhota, na trojmezí Česka, Rakouska a Slovenska → Morava."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "Univerzita Palackého – délky řek",
+          "url": "https://geography.upol.cz/soubory/lide/fnukal/clanek2005-4.pdf"
+        },
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_089_dyje_1.tif"
+        }
+      ]
     },
     {
       "id": "odra",
@@ -120,7 +342,33 @@
         273.1
       ],
       "fact": "Pramení v Oderských vrších. Přes Ostravsko a Polsko pokračuje do Baltského moře.",
-      "hint": "Hledej na severovýchodě Česka, poblíž Ostravy."
+      "hint": "Hledej na severovýchodě Česka, poblíž Ostravy.",
+      "lengthKm": 841,
+      "details": [
+        [
+          "Délka celého toku",
+          "≈ 841 km (celý tok až k moři)"
+        ],
+        [
+          "Pramen / vznik",
+          "Oderské vrchy, pod Fidlovým kopcem poblíž Kozlova."
+        ],
+        [
+          "Ústí / soutok",
+          "Přes Štětínský záliv u Štětína → Baltské moře. Neústí do další řeky."
+        ]
+      ],
+      "detailNote": "Délka je orientační, zaokrouhlená na celé kilometry; podle zdroje a způsobu měření se může lišit. Mapa zobrazuje jen české úseky.",
+      "sources": [
+        {
+          "title": "Mezinárodní komise pro ochranu Odry",
+          "url": "https://mkoo.pl/index.php?aid=9&lang=CZ&mid=38"
+        },
+        {
+          "title": "VÚV TGM – charakteristika toku",
+          "url": "https://www.dibavod.cz/data/download/char_067_odra_1.tif"
+        }
+      ]
     }
   ],
   "rule": "Řeka je celá modrá čára, ne jen očíslovaný bod. Číslo slouží k výběru. Toky jsou pro přehlednost zjednodušené; mapa ukazuje jejich úseky na území Česka."

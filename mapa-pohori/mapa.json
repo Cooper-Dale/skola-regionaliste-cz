@@ -1,6 +1,6 @@
 {
   "title": "Slepá mapa: pohoří",
-  "intro": "Poznej 10 pohoří Česka podle jejich polohy. Prozkoumej příhraniční hory od Šumavy po Beskydy.",
+  "intro": "Poznej 10 pohoří Česka podle polohy. Při učení objevíš i jejich nejvyšší vrcholy na českém území a nadmořské výšky.",
   "items": [
     {
       "id": "sumava",
@@ -12,7 +12,28 @@
         442.9
       ],
       "fact": "Táhne se podél jihozápadní hranice Čech. Její nejvyšší vrchol na českém území je Plechý.",
-      "hint": "Hledej na jihozápadní hranici s Německem."
+      "hint": "Hledej na jihozápadní hranici s Německem.",
+      "peak": {
+        "name": "Plechý",
+        "elevationM": 1378
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Plechý"
+        ],
+        [
+          "Nadmořská výška",
+          "1 378 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území. Nejvyšší vrchol celé Šumavy leží v Německu.",
+      "sources": [
+        {
+          "title": "Správa NP Šumava",
+          "url": "https://vychazky.npsumava.cz/trasy/np-sumava/sumavsky-prales/"
+        }
+      ]
     },
     {
       "id": "cesky-les",
@@ -24,7 +45,28 @@
         300.7
       ],
       "fact": "Leží na západní hranici s Německem, severozápadně od Šumavy. Nejvyšším vrcholem je Čerchov.",
-      "hint": "Hledej na západní hranici, severozápadně od Šumavy."
+      "hint": "Hledej na západní hranici, severozápadně od Šumavy.",
+      "peak": {
+        "name": "Čerchov",
+        "elevationM": 1042
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Čerchov"
+        ],
+        [
+          "Nadmořská výška",
+          "1 042 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území.",
+      "sources": [
+        {
+          "title": "AOPK ČR",
+          "url": "https://ceskyles.aopk.gov.cz/-/den-ceskeho-lesa-na-cerchove"
+        }
+      ]
     },
     {
       "id": "krusne-hory",
@@ -36,7 +78,28 @@
         151.8
       ],
       "fact": "Leží na severozápadní hranici s Německem. Nejvyšším vrcholem je Klínovec.",
-      "hint": "Hledej na severozápadě podél německé hranice."
+      "hint": "Hledej na severozápadě podél německé hranice.",
+      "peak": {
+        "name": "Klínovec",
+        "elevationM": 1244
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Klínovec"
+        ],
+        [
+          "Nadmořská výška",
+          "1 244 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území.",
+      "sources": [
+        {
+          "title": "Národní lesnický institut",
+          "url": "https://nli.gov.cz/wp-content/uploads/2022/01/OPRL-LO01-Krusne_hory.pdf"
+        }
+      ]
     },
     {
       "id": "jizerske-hory",
@@ -52,6 +115,27 @@
       "labelAnchor": [
         365,
         55
+      ],
+      "peak": {
+        "name": "Smrk",
+        "elevationM": 1124
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Smrk"
+        ],
+        [
+          "Nadmořská výška",
+          "1 124 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území. Nejvyšší vrchol celých Jizerských hor leží v Polsku.",
+      "sources": [
+        {
+          "title": "AOPK ČR",
+          "url": "https://jizerskehory.aopk.gov.cz/web/chko-jizerske-hory/poznejte-chko"
+        }
       ]
     },
     {
@@ -68,6 +152,27 @@
       "labelAnchor": [
         505,
         56
+      ],
+      "peak": {
+        "name": "Sněžka",
+        "elevationM": 1603
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Sněžka"
+        ],
+        [
+          "Nadmořská výška",
+          "1 603 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území. Starší údaj 1 602 m se vztahuje k měřickému bodu; skutečný vrchol Sněžky dosahuje 1 603 m.",
+      "sources": [
+        {
+          "title": "Krkonoše – oficiální web",
+          "url": "https://nove.krkonose.eu/snezka"
+        }
       ]
     },
     {
@@ -84,6 +189,27 @@
       "labelAnchor": [
         500,
         280
+      ],
+      "peak": {
+        "name": "Velká Deštná",
+        "elevationM": 1115
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Velká Deštná"
+        ],
+        [
+          "Nadmořská výška",
+          "1 115 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území.",
+      "sources": [
+        {
+          "title": "Obec Deštné v Orlických horách",
+          "url": "https://www.obec-destne.cz/obec/turistika-1/chko-oh/"
+        }
       ]
     },
     {
@@ -100,6 +226,27 @@
       "labelAnchor": [
         615,
         158
+      ],
+      "peak": {
+        "name": "Králický Sněžník",
+        "elevationM": 1424
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Králický Sněžník"
+        ],
+        [
+          "Nadmořská výška",
+          "1 424 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území.",
+      "sources": [
+        {
+          "title": "AOPK ČR",
+          "url": "https://drusop.aopk.gov.cz/ost/chrobjekty/zchru/brow.php?ID=1298&SHOW_ONE=1"
+        }
       ]
     },
     {
@@ -116,6 +263,27 @@
       "labelAnchor": [
         735,
         255
+      ],
+      "peak": {
+        "name": "Praděd",
+        "elevationM": 1491
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Praděd"
+        ],
+        [
+          "Nadmořská výška",
+          "1 491 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území.",
+      "sources": [
+        {
+          "title": "AOPK ČR",
+          "url": "https://aopk.gov.cz/documents/873750/983049/Jeseniky_kniha.pdf/68622c17-6456-68b8-16de-6c7fb097dc2e?download=true&t=1649736469344&version=1.0"
+        }
       ]
     },
     {
@@ -128,7 +296,28 @@
         330.8
       ],
       "fact": "Leží na východě Česka u hranice se Slovenskem. Nejvyšším vrcholem je Lysá hora.",
-      "hint": "Hledej na východě Česka, jižně od Ostravy."
+      "hint": "Hledej na východě Česka, jižně od Ostravy.",
+      "peak": {
+        "name": "Lysá hora",
+        "elevationM": 1323
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Lysá hora"
+        ],
+        [
+          "Nadmořská výška",
+          "1 323 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území.",
+      "sources": [
+        {
+          "title": "Turistická oblast Beskydy-Valašsko",
+          "url": "https://www.beskydyportal.cz/cz/vylet/na-lysou-horu-a-zpet"
+        }
+      ]
     },
     {
       "id": "bile-karpaty",
@@ -140,7 +329,28 @@
         428.5
       ],
       "fact": "Leží na jihovýchodě Moravy podél hranice se Slovenskem. Nejvyšším vrcholem je Velká Javořina.",
-      "hint": "Hledej na jihovýchodní hranici se Slovenskem."
+      "hint": "Hledej na jihovýchodní hranici se Slovenskem.",
+      "peak": {
+        "name": "Velká Javořina",
+        "elevationM": 970
+      },
+      "details": [
+        [
+          "Nejvyšší vrchol v Česku",
+          "Velká Javořina"
+        ],
+        [
+          "Nadmořská výška",
+          "970 m n. m."
+        ]
+      ],
+      "detailNote": "Výšky uvádíme na celé metry. U příhraničních pohoří jde o vrchol na českém území.",
+      "sources": [
+        {
+          "title": "AOPK ČR",
+          "url": "https://ceskyraj.aopk.gov.cz/web/chko-bile-karpaty/relief"
+        }
+      ]
     }
   ],
   "rule": "Většinu těchto pohoří najdeš u státních hranic. Barevná plocha znázorňuje českou část pohoří podle geomorfologického členění, nikoli území národního parku."

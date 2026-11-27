@@ -43,3 +43,40 @@ for(const folder of ['mapa-mesta','mapa-reky','mapa-narodni-parky','mapa-pohori'
  console.log(folder+': data, both quiz modes, assistance, duplicate clicks, results and targeted retry OK');
 }
 assert.deepEqual(shuffled([1,2,3],()=>0),[2,3,1]);
+const cities=JSON.parse(fs.readFileSync(path.join(root,'mapa-mesta/mapa.json'),'utf8'));
+assert.equal(cities.items.length,35);
+assert.equal(cities.items.filter(item=>item.regional).length,13);
+assert(cities.selectable);
+for(const size of [1,2,3,5,13,35]) {
+ const ids=cities.items.slice(-size).map(item=>item.id);
+ const quiz=new MapQuiz(cities.items,()=>.41);quiz.start('name',ids);
+ assert.equal(quiz.queue.length,size);
+ while(!quiz.finished) {
+  assert.equal(quiz.choices.length,Math.min(4,size));
+  assert(quiz.choices.every(id=>ids.includes(id)));
+  const excluded=cities.items.find(item=>!ids.includes(item.id));
+  if(excluded)assert.equal(quiz.answer(excluded.id),false);
+  quiz.answer(quiz.current.id);quiz.next();
+ }
+ assert.equal(quiz.score,size);
+}
+const selected=cities.items.slice(0,5).map(item=>item.id);
+const retryQuiz=new MapQuiz(cities.items,()=>.4);
+retryQuiz.start('find',[selected[0]],selected);
+assert.equal(retryQuiz.queue.length,1);
+assert.equal(retryQuiz.pool.length,5);
+assert.equal(retryQuiz.answer(selected[1]),true);
+assert.equal(retryQuiz.score,0);
+assert.throws(()=>new MapQuiz(cities.items).start('name',[]),RangeError);
+assert.throws(()=>new MapQuiz(cities.items).start('find',['missing']),RangeError);
+for(const folder of ['mapa-pohori','mapa-reky']) {
+ const data=JSON.parse(fs.readFileSync(path.join(root,folder,'mapa.json'),'utf8'));
+ for(const item of data.items) {
+  assert(item.details.length>=2);
+  assert(item.sources.length>0);
+  assert(item.sources.every(source=>source.url.startsWith('https://')));
+  if(folder==='mapa-pohori')assert(item.peak.name&&item.peak.elevationM>0);
+  else {assert(item.lengthKm>0);assert.equal(item.details.length,3);assert(item.details[0][1].includes('≈'));}
+ }
+}
+console.log('Custom city subsets (1–35), excluded answers, retry distractors, empty selections and enriched facts OK');

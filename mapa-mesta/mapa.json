@@ -1,6 +1,6 @@
 {
   "title": "Slepá mapa: města",
-  "intro": "Poznej 13 krajských měst Česka. Nejdřív je prozkoumej, pak je zkus najít nebo pojmenovat.",
+  "intro": "Poznej 35 měst Česka. Vyber si krajská města, všechna nebo vlastní skupinu podle své učebnice.",
   "items": [
     {
       "id": "praha",
@@ -12,7 +12,8 @@
         227.8
       ],
       "fact": "Hlavní město Česka. Leží ve středních Čechách na Vltavě.",
-      "hint": "Hledej ve středních Čechách."
+      "hint": "Hledej ve středních Čechách.",
+      "regional": true
     },
     {
       "id": "brno",
@@ -24,7 +25,8 @@
         393.0
       ],
       "fact": "Krajské město Jihomoravského kraje. Leží na jihovýchodě Česka.",
-      "hint": "Hledej na jižní Moravě."
+      "hint": "Hledej na jižní Moravě.",
+      "regional": true
     },
     {
       "id": "ostrava",
@@ -36,7 +38,8 @@
         274.1
       ],
       "fact": "Krajské město Moravskoslezského kraje. Leží na severovýchodě Česka, blízko Polska.",
-      "hint": "Hledej na severovýchodě, blízko polské hranice."
+      "hint": "Hledej na severovýchodě, blízko polské hranice.",
+      "regional": true
     },
     {
       "id": "plzen",
@@ -48,7 +51,8 @@
         290.2
       ],
       "fact": "Krajské město Plzeňského kraje. Leží v západních Čechách.",
-      "hint": "Hledej v západních Čechách, jižně od Karlových Varů."
+      "hint": "Hledej v západních Čechách, jižně od Karlových Varů.",
+      "regional": true
     },
     {
       "id": "karlovy-vary",
@@ -60,7 +64,8 @@
         202.5
       ],
       "fact": "Krajské město Karlovarského kraje. Leží na západě Čech při řece Ohři.",
-      "hint": "Hledej na západě Čech, severozápadně od Plzně."
+      "hint": "Hledej na západě Čech, severozápadně od Plzně.",
+      "regional": true
     },
     {
       "id": "usti-nad-labem",
@@ -72,7 +77,8 @@
         121.3
       ],
       "fact": "Krajské město Ústeckého kraje. Leží na severozápadě Čech na Labi.",
-      "hint": "Hledej v severozápadních Čechách, blízko Německa."
+      "hint": "Hledej v severozápadních Čechách, blízko Německa.",
+      "regional": true
     },
     {
       "id": "liberec",
@@ -84,7 +90,8 @@
         101.0
       ],
       "fact": "Krajské město Libereckého kraje. Leží na severu Čech, poblíž Jizerských hor.",
-      "hint": "Hledej na severu Čech, východně od Ústí nad Labem."
+      "hint": "Hledej na severu Čech, východně od Ústí nad Labem.",
+      "regional": true
     },
     {
       "id": "hradec-kralove",
@@ -96,7 +103,8 @@
         204.8
       ],
       "fact": "Krajské město Královéhradeckého kraje. Leží ve východních Čechách, severně od Pardubic.",
-      "hint": "Hledej ve východních Čechách; ze dvou blízkých bodů je to ten severnější."
+      "hint": "Hledej ve východních Čechách; ze dvou blízkých bodů je to ten severnější.",
+      "regional": true
     },
     {
       "id": "pardubice",
@@ -112,7 +120,8 @@
       "labelAnchor": [
         490.8,
         278
-      ]
+      ],
+      "regional": true
     },
     {
       "id": "ceske-budejovice",
@@ -124,7 +133,8 @@
         433.2
       ],
       "fact": "Krajské město Jihočeského kraje. Leží v jižních Čechách na Vltavě.",
-      "hint": "Hledej v jižních Čechách, západně od Jihlavy."
+      "hint": "Hledej v jižních Čechách, západně od Jihlavy.",
+      "regional": true
     },
     {
       "id": "jihlava",
@@ -136,7 +146,8 @@
         355.2
       ],
       "fact": "Krajské město Kraje Vysočina. Leží mezi Prahou a Brnem, v oblasti Českomoravské vrchoviny.",
-      "hint": "Hledej přibližně mezi Prahou a Brnem."
+      "hint": "Hledej přibližně mezi Prahou a Brnem.",
+      "regional": true
     },
     {
       "id": "olomouc",
@@ -148,7 +159,8 @@
         318.6
       ],
       "fact": "Krajské město Olomouckého kraje. Leží ve střední části Moravy na řece Moravě.",
-      "hint": "Hledej na střední Moravě, severovýchodně od Brna."
+      "hint": "Hledej na střední Moravě, severovýchodně od Brna.",
+      "regional": true
     },
     {
       "id": "zlin",
@@ -160,8 +172,296 @@
         386.6
       ],
       "fact": "Krajské město Zlínského kraje. Leží na východní Moravě, jižně od Ostravy.",
-      "hint": "Hledej na východní Moravě, jihovýchodně od Olomouce."
+      "hint": "Hledej na východní Moravě, jihovýchodně od Olomouce.",
+      "regional": true
+    },
+    {
+      "id": "cheb",
+      "name": "Cheb",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        82.1,
+        228.7
+      ],
+      "fact": "Leží na západě Čech, blízko Německa, na řece Ohři.",
+      "hint": "Hledej na samém západě Čech, západně od Karlových Varů.",
+      "regional": false
+    },
+    {
+      "id": "decin",
+      "name": "Děčín",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        303.0,
+        98.8
+      ],
+      "fact": "Leží na severu Čech na Labi, blízko Českého Švýcarska a hranice s Německem.",
+      "hint": "Hledej severně od Ústí nad Labem.",
+      "regional": false
+    },
+    {
+      "id": "teplice",
+      "name": "Teplice",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        256.2,
+        125.0
+      ],
+      "fact": "Lázeňské město v severozápadních Čechách pod Krušnými horami.",
+      "hint": "Hledej západně od Ústí nad Labem, pod Krušnými horami.",
+      "regional": false
+    },
+    {
+      "id": "most",
+      "name": "Most",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        233.6,
+        150.4
+      ],
+      "fact": "Leží v severozápadních Čechách jižně od Krušných hor.",
+      "hint": "Hledej mezi Karlovými Vary a Teplicemi.",
+      "regional": false
+    },
+    {
+      "id": "kladno",
+      "name": "Kladno",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        289.6,
+        216.2
+      ],
+      "fact": "Leží ve středních Čechách, severozápadně od Prahy.",
+      "hint": "Hledej kousek severozápadně od Prahy.",
+      "regional": false
+    },
+    {
+      "id": "mlada-boleslav",
+      "name": "Mladá Boleslav",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        385.6,
+        167.4
+      ],
+      "fact": "Leží ve středních Čechách severovýchodně od Prahy, na řece Jizeře.",
+      "hint": "Hledej mezi Prahou a Libercem.",
+      "regional": false
+    },
+    {
+      "id": "kolin",
+      "name": "Kolín",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        421.3,
+        238.3
+      ],
+      "fact": "Leží ve středních Čechách na Labi, severně od Kutné Hory.",
+      "hint": "Hledej východně od Prahy; ze dvou blízkých měst je to severnější.",
+      "regional": false
+    },
+    {
+      "id": "kutna-hora",
+      "name": "Kutná Hora",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        429.4,
+        253.0
+      ],
+      "fact": "Leží ve středních Čechách jihovýchodně od Prahy, jižně od Kolína.",
+      "hint": "Hledej jižně od Kolína.",
+      "regional": false
+    },
+    {
+      "id": "tabor",
+      "name": "Tábor",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        356.1,
+        351.8
+      ],
+      "fact": "Jihočeské město na Lužnici, severně od Českých Budějovic.",
+      "hint": "Hledej mezi Prahou a Českými Budějovicemi.",
+      "regional": false
+    },
+    {
+      "id": "pisek",
+      "name": "Písek",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        294.9,
+        371.4
+      ],
+      "fact": "Jihočeské město na řece Otavě.",
+      "hint": "Hledej severozápadně od Českých Budějovic.",
+      "regional": false
+    },
+    {
+      "id": "cesky-krumlov",
+      "name": "Český Krumlov",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        315.0,
+        463.5
+      ],
+      "fact": "Leží v jižních Čechách na Vltavě, jižně od Českých Budějovic.",
+      "hint": "Hledej jižně od Českých Budějovic, blízko Šumavy.",
+      "regional": false
+    },
+    {
+      "id": "trebic",
+      "name": "Třebíč",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        503.0,
+        388.7
+      ],
+      "fact": "Město na Vysočině jihovýchodně od Jihlavy, na řece Jihlavě.",
+      "hint": "Hledej jihovýchodně od Jihlavy a západně od Brna.",
+      "regional": false
+    },
+    {
+      "id": "znojmo",
+      "name": "Znojmo",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        523.1,
+        455.2
+      ],
+      "fact": "Leží na jižní Moravě na Dyji, blízko Rakouska a Národního parku Podyjí.",
+      "hint": "Hledej jihozápadně od Brna, u hranice s Rakouskem.",
+      "regional": false
+    },
+    {
+      "id": "breclav",
+      "name": "Břeclav",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        623.0,
+        473.1
+      ],
+      "fact": "Leží na jižní Moravě na Dyji, poblíž hranic s Rakouskem a Slovenskem.",
+      "hint": "Hledej jižně od Brna a východně od Znojma.",
+      "regional": false
+    },
+    {
+      "id": "uherske-hradiste",
+      "name": "Uherské Hradiště",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        692.4,
+        415.6
+      ],
+      "fact": "Město v jihovýchodní části Moravy na řece Moravě.",
+      "hint": "Hledej jihozápadně od Zlína.",
+      "regional": false
+    },
+    {
+      "id": "opava",
+      "name": "Opava",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        745.5,
+        254.8
+      ],
+      "fact": "Slezské město severozápadně od Ostravy, na řece Opavě.",
+      "hint": "Hledej severozápadně od Ostravy, blízko Polska.",
+      "regional": false
+    },
+    {
+      "id": "frydek-mistek",
+      "name": "Frýdek-Místek",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        799.0,
+        301.7
+      ],
+      "fact": "Leží na severovýchodě Česka jižně od Ostravy, poblíž Beskyd.",
+      "hint": "Hledej jižně od Ostravy, pod Beskydami.",
+      "regional": false
+    },
+    {
+      "id": "prerov",
+      "name": "Přerov",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        691.3,
+        344.3
+      ],
+      "fact": "Moravské město na Bečvě, jihovýchodně od Olomouce.",
+      "hint": "Hledej jihovýchodně od Olomouce a severně od Zlína.",
+      "regional": false
+    },
+    {
+      "id": "prostejov",
+      "name": "Prostějov",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        650.6,
+        341.2
+      ],
+      "fact": "Leží ve střední části Moravy, jihozápadně od Olomouce.",
+      "hint": "Hledej jihozápadně od Olomouce.",
+      "regional": false
+    },
+    {
+      "id": "litomysl",
+      "name": "Litomyšl",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        554.5,
+        267.2
+      ],
+      "fact": "Město ve východních Čechách, jihovýchodně od Pardubic.",
+      "hint": "Hledej mezi Pardubicemi a severní Moravou.",
+      "regional": false
+    },
+    {
+      "id": "jindrichuv-hradec",
+      "name": "Jindřichův Hradec",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        397.6,
+        401.8
+      ],
+      "fact": "Leží na východě jižních Čech, východně od Českých Budějovic.",
+      "hint": "Hledej východně od Českých Budějovic, jižně od Jihlavy.",
+      "regional": false
+    },
+    {
+      "id": "kromeriz",
+      "name": "Kroměříž",
+      "kind": "city",
+      "path": "",
+      "anchor": [
+        684.4,
+        373.4
+      ],
+      "fact": "Moravské město na řece Moravě, severozápadně od Zlína.",
+      "hint": "Hledej mezi Přerovem a Zlínem.",
+      "regional": false
     }
   ],
-  "rule": "Praha je hlavní město a sídlo dvou krajů. Proto má Česko 14 krajů, ale jen 13 různých krajských měst. Sever je na mapě nahoře."
+  "rule": "Vyber si města, která chceš procvičovat. Praha je sídlem dvou krajů, proto má Česko 14 krajů, ale jen 13 různých krajských měst. Tečka ukazuje polohu města; posunutá číselná značka je s ní spojená čarou.",
+  "selectable": true
 }
