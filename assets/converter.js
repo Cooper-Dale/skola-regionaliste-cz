@@ -81,6 +81,17 @@ function render() {
     mark.id = 'comma'; mark.textContent = ','; tape.append(mark);
     previousTape = key;
   }
+  // Light up the padding zeros used in the result, including the zero before
+  // the comma for values below one. Keep unused positions dimmed.
+  const firstNonzero = digits.search(/[1-9]/);
+  const lastNonzero = digits.search(/[1-9]0*$/);
+  const resultStart = firstNonzero < 0 ? point - 1 : Math.min(firstNonzero, point - 1);
+  const resultEnd = Math.max(point, lastNonzero + 1);
+  Array.from(tape.children).forEach((cell,i) => {
+    if (cell.id === 'comma') return;
+    const padding = i < left || i >= digits.length - right;
+    cell.className = padding && (i < resultStart || i >= resultEnd) ? 'digit pad' : 'digit';
+  });
   byId('comma').style.transform = 'translateX(calc(' + (.14 + .97 * point) + 'em - 50%))';
   byId('equation').textContent = display(digits,start) + ' ' + from.symbol + ' = ' + display(digits,point) + ' ' + to.symbol;
   const count = Math.abs(shift), places = count === 1 ? 'místo' : count < 5 ? 'místa' : 'míst';
